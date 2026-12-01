@@ -4,7 +4,7 @@
   <questiontext format="html"><text><![CDATA[<p>6.1 A square of side \(L\) meters lies in the \(x\)-\(y\) plane in a region, where the magnetic field is given by \(\mathbf{B} = B_0(2\hat{\mathbf{i}} + 3\hat{\mathbf{j}} + 4\hat{\mathbf{k}})\,\text{T}\), where \(B_0\) is constant. The magnitude of flux passing through the square is</p>]]></text></questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Side length of the square \(= L\text{ m}\).<br/>The square lies in the \(x\)-\(y\) plane.<br/>The magnetic field is \(\mathbf{B} = B_0(2\hat{\mathbf{i}} + 3\hat{\mathbf{j}} + 4\hat{\mathbf{k}})\,\text{T}\), where \(B_0\) is a constant.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the square lies in the \(x\)-\(y\) plane, its area vector \(\mathbf{A}\) is perpendicular to the \(x\)-\(y\) plane, i.e., along the \(z\)-axis (\(\hat{\mathbf{k}}\)). Because only the magnitude of the magnetic flux is required, we take \(\mathbf{A} = L^2\hat{\mathbf{k}}\text{ m}^2\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The magnetic flux \(\Phi\) passing through a flat surface of area vector \(\mathbf{A}\) in a uniform magnetic field \(\mathbf{B}\) is given by:<br/>\[\Phi = \mathbf{B} \cdot \mathbf{A}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(\mathbf{B}\) and \(\mathbf{A}\) into the flux formula:<br/>\[|\Phi| = \left| B_0(2\hat{\mathbf{i}} + 3\hat{\mathbf{j}} + 4\hat{\mathbf{k}}) \cdot (L^2\hat{\mathbf{k}}) \right|\]<br/>Using \(\hat{\mathbf{i}} \cdot \hat{\mathbf{k}} = 0\), \(\hat{\mathbf{j}} \cdot \hat{\mathbf{k}} = 0\), and \(\hat{\mathbf{k}} \cdot \hat{\mathbf{k}} = 1\):<br/>\[|\Phi| = |B_0 L^2 (0 + 0 + 4)| = 4 B_0 L^2\text{ Wb}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The unit of \(\mathbf{B} \cdot \mathbf{A}\) is \(\text{T}\cdot\text{m}^2 = \text{Wb}\), which matches the SI unit of magnetic flux. Only the \(z\)-component of the magnetic field contributes to the flux through a surface in the \(x\)-\(y\) plane. Thus, the magnitude of flux passing through the square is \(4 B_0 L^2\text{ Wb}\).</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -14,15 +14,14 @@
   <answer fraction="100" format="html"><text><![CDATA[<p>\(4 B_0 L^2\text{ Wb.}\)</p>]]></text></answer>
   <answer fraction="0" format="html"><text><![CDATA[<p>\(\sqrt{29} B_0 L^2\text{ Wb.}\)</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_1</text></tag>
-    <tag><text>class:class_12</text></tag>
-    <tag><text>chapter:electromagnetic_induction</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>section:mcq-1</text></tag>
+    <tag><text>class:class-12</text></tag>
+    <tag><text>chapter:electromagnetic-induction</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:easy</text></tag>
-    <tag><text>blooms:apply</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:text</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -33,7 +32,7 @@
   <questiontext format="html"><text><![CDATA[<p>6.2 A loop, made of straight edges has six corners at \(A(0,0,0)\), \(B(L,0,0)\), \(C(L,L,0)\), \(D(0,L,0)\), \(E(0,L,L)\) and \(F(0,0,L)\). A magnetic field \(\mathbf{B} = B_0(\hat{\mathbf{i}} + \hat{\mathbf{k}})\,\text{T}\) is present in the region. The flux passing through the loop \(ABCDEFA\) (in that order) is</p>]]></text></questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Vertices of the loop \(ABCDEFA\) in order: \(A(0,0,0)\), \(B(L,0,0)\), \(C(L,L,0)\), \(D(0,L,0)\), \(E(0,L,L)\), \(F(0,0,L)\).<br/>Magnetic field: \(\mathbf{B} = B_0(\hat{\mathbf{i}} + \hat{\mathbf{k}})\,\text{T}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The non-planar loop \(ABCDEFA\) can be decomposed into two planar square loops sharing the common edge \(AD\) traversed in opposite directions: loop \(ABCDA\) in the \(x\)-\(y\) plane (\(z = 0\)) and loop \(ADEFA\) in the \(y\)-\(z\) plane (\(x = 0\)). By the right-hand rule for the given traversal order, the outward normal directions determine the area vectors \(\mathbf{A}_1\) and \(\mathbf{A}_2\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a closed loop composed of planar segments, the total area vector is the vector sum of the area vectors of the individual planar loops:<br/>\[\mathbf{A} = \mathbf{A}_1 + \mathbf{A}_2\]<br/>The magnetic flux through the loop is:<br/>\[\Phi = \mathbf{B} \cdot \mathbf{A}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For loop \(ABCDA\) in the \(x\)-\(y\) plane, \(\overrightarrow{AB} = L\hat{\mathbf{i}}\) and \(\overrightarrow{BC} = L\hat{\mathbf{j}}\). Using the right-hand rule:<br/>\[\mathbf{A}_1 = \overrightarrow{AB} \times \overrightarrow{BC} = (L\hat{\mathbf{i}}) \times (L\hat{\mathbf{j}}) = L^2\hat{\mathbf{k}}\]<br/>For loop \(ADEFA\) in the \(y\)-\(z\) plane, \(\overrightarrow{DE} = L\hat{\mathbf{k}}\) and \(\overrightarrow{EF} = -L\hat{\mathbf{j}}\). Using the right-hand rule:<br/>\[\mathbf{A}_2 = \overrightarrow{DE} \times \overrightarrow{EF} = (L\hat{\mathbf{k}}) \times (-L\hat{\mathbf{j}}) = L^2\hat{\mathbf{i}}\]<br/>The total area vector of the loop \(ABCDEFA\) is:<br/>\[\mathbf{A} = \mathbf{A}_1 + \mathbf{A}_2 = L^2\hat{\mathbf{i}} + L^2\hat{\mathbf{k}}\]<br/>Now calculate the magnetic flux:<br/>\[\Phi = \mathbf{B} \cdot \mathbf{A} = B_0(\hat{\mathbf{i}} + \hat{\mathbf{k}}) \cdot (L^2\hat{\mathbf{i}} + L^2\hat{\mathbf{k}}) = B_0 L^2 (1 + 1) = 2 B_0 L^2\text{ Wb}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both components of \(\mathbf{B}\) align positively with the respective planar area vectors, giving a positive sum with units \(\text{T}\cdot\text{m}^2 = \text{Wb}\). Thus, the flux passing through the loop \(ABCDEFA\) is \(2 B_0 L^2\text{ Wb}\).</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -43,15 +42,14 @@
   <answer fraction="0" format="html"><text><![CDATA[<p>\(\sqrt{2} B_0 L^2\text{ Wb.}\)</p>]]></text></answer>
   <answer fraction="0" format="html"><text><![CDATA[<p>\(4 B_0 L^2\text{ Wb.}\)</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_1</text></tag>
-    <tag><text>class:class_12</text></tag>
-    <tag><text>chapter:electromagnetic_induction</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>section:mcq-1</text></tag>
+    <tag><text>class:class-12</text></tag>
+    <tag><text>chapter:electromagnetic-induction</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:medium</text></tag>
-    <tag><text>blooms:apply</text></tag>
     <tag><text>calculation:moderate</text></tag>
     <tag><text>media:text</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -64,7 +62,7 @@
     </questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A cylindrical bar magnet rotates about its own longitudinal symmetry axis with angular speed \(\omega\). An external wire connects the axis of the magnet through an ammeter \(A\) to a sliding contact on the cylindrical surface.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The cylindrical bar magnet is assumed to have an axially symmetric magnetic field distribution about its axis of rotation, and the external circuit remains stationary.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>According to Faraday's law of electromagnetic induction, the induced electromotive force \(\varepsilon\) in a closed circuit is equal to the negative rate of change of magnetic flux \(\Phi\) linked with the circuit:<br/>\[\varepsilon = -\frac{d\Phi}{dt}\]<br/>By Ohm's law, the induced current is \(I = \frac{\varepsilon}{R}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Because the cylindrical bar magnet is symmetric about its axis of rotation, rotating it about this axis leaves the magnetic field at every point in space unchanged with time. Consequently, the magnetic flux \(\Phi\) linked with the closed circuit remains constant:<br/>\[\frac{d\Phi}{dt} = 0 \implies \varepsilon = 0\]<br/>Therefore, the current through the ammeter is:<br/>\[I = \frac{0}{R} = 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since there is no change in magnetic flux linked with the circuit, no e.m.f. is induced. Thus, no current flows through the ammeter \(A\).</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -74,15 +72,14 @@
   <answer fraction="0" format="html"><text><![CDATA[<p>an alternating sinusoidal current flows through the ammeter A with a time period \(T = 2\pi /\omega\)</p>]]></text></answer>
   <answer fraction="0" format="html"><text><![CDATA[<p>a time varying non-sinosoidal current flows through the ammeter A.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_1</text></tag>
-    <tag><text>class:class_12</text></tag>
-    <tag><text>chapter:electromagnetic_induction</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>section:mcq-1</text></tag>
+    <tag><text>class:class-12</text></tag>
+    <tag><text>chapter:electromagnetic-induction</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:medium</text></tag>
-    <tag><text>blooms:understand</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:diagram</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -95,7 +92,7 @@
     </questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two coplanar circular coils \(A\) and \(B\) are placed side by side. Coil \(B\) is stationary, and coil \(A\) moves towards \(B\) with velocity \(\mathbf{v}\). Current flows in \(B\) in the counterclockwise direction while \(A\) moves, and stops when \(A\) stops moving.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the plane of the coils be the \(x\)-\(y\) plane, with the \(+z\) axis pointing out of the page. By the right-hand rule, a counterclockwise current produces a magnetic field pointing out of the page inside the coil and into the page outside the coil.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Faraday's law and Lenz's law state that an induced current flows in a coil only when the magnetic flux through it changes, and the direction of the induced current opposes the change in magnetic flux:<br/>\[\varepsilon = -\frac{d\Phi}{dt}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Since the current in \(B\) stops as soon as \(A\) stops moving, the magnetic flux through \(B\) does not change when \(A\) is stationary. This implies that the current in coil \(A\) must be constant (not time-varying).<br/>2. In coil \(B\), the induced current is counterclockwise, which produces a magnetic field pointing out of the page inside \(B\). By Lenz's law, as \(A\) moves towards \(B\), the magnetic flux through \(B\) due to \(A\) is increasing, so the induced field in \(B\) must oppose the field from \(A\) at the location of \(B\). Therefore, the magnetic field at \(B\) due to \(A\) must be pointing into the page.<br/>3. For a circular coil \(A\), the magnetic field outside the loop (at \(B\)) points into the page when the magnetic field inside \(A\) points out of the page. By the right-hand rule, an outward magnetic field inside \(A\) corresponds to a counterclockwise current in \(A\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>A constant current in \(A\) explains why induction ceases when motion stops, and a counterclockwise direction in \(A\) produces an inward external field at \(B\) whose increase is opposed by a counterclockwise induced current in \(B\). Hence, there is a constant current in the counterclockwise direction in \(A\).</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -105,15 +102,14 @@
   <answer fraction="0" format="html"><text><![CDATA[<p>there is no current in A.</p>]]></text></answer>
   <answer fraction="100" format="html"><text><![CDATA[<p>there is a constant current in the counterclockwise direction in A.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_1</text></tag>
-    <tag><text>class:class_12</text></tag>
-    <tag><text>chapter:electromagnetic_induction</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>section:mcq-1</text></tag>
+    <tag><text>class:class-12</text></tag>
+    <tag><text>chapter:electromagnetic-induction</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:medium</text></tag>
-    <tag><text>blooms:analyze</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:diagram</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -126,7 +122,7 @@
     </questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Coils \(A\) and \(B\) are initially coplanar at \(t = 0\). Coil \(B\) is stationary, and coil \(A\) rotates about a vertical axis in its plane with angular velocity \(\omega\). No current flows in \(B\) when \(A\) is at rest. At \(t = 0\), the induced current in \(B\) is counterclockwise.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Take the direction out of the page as positive (\(+z\)). A counterclockwise current produces an outward magnetic field inside the coil and an inward field outside the coil in the same plane; a clockwise current produces an inward field inside the coil and an outward field outside the coil in the same plane.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Faraday's law and Lenz's law, the induced current in \(B\) opposes the change in magnetic flux through \(B\). When \(A\) rotates by an angle \(\theta = \omega t\) from the coplanar position, the magnetic flux through \(B\) due to \(A\) is proportional to \(\cos(\omega t)\), so its magnitude decreases as \(A\) rotates away from \(t = 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Since no current is induced in \(B\) when \(A\) is at rest, the current in \(A\) must be constant (steady).<br/>2. At \(t = 0\), \(A\) begins to rotate away from the coplanar position, so the magnetic flux through \(B\) due to \(A\) decreases in magnitude.<br/>3. The induced current in \(B\) at \(t = 0\) is counterclockwise, which produces an outward magnetic field inside \(B\). By Lenz's law, \(B\) generates this outward field to oppose a decrease in outward magnetic flux through \(B\).<br/>4. Therefore, the magnetic field at \(B\) produced by coil \(A\) at \(t = 0\) must be pointing out of the page. For the field outside coil \(A\) (at \(B\)) to point out of the page, the field inside coil \(A\) must point into the page, which corresponds to a clockwise current in \(A\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>A steady clockwise current in \(A\) creates an outward flux at \(B\) that decreases upon rotation, inducing a counterclockwise current in \(B\) to oppose the decrease. Hence, there is a constant current clockwise in coil \(A\).</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -136,15 +132,14 @@
   <answer fraction="0" format="html"><text><![CDATA[<p>varying current counterclockwise.</p>]]></text></answer>
   <answer fraction="0" format="html"><text><![CDATA[<p>constant current counterclockwise.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_1</text></tag>
-    <tag><text>class:class_12</text></tag>
-    <tag><text>chapter:electromagnetic_induction</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>section:mcq-1</text></tag>
+    <tag><text>class:class-12</text></tag>
+    <tag><text>chapter:electromagnetic-induction</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:hard</text></tag>
-    <tag><text>blooms:analyze</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:diagram</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -155,7 +150,7 @@
   <questiontext format="html"><text><![CDATA[<p>6.6 The self inductance \(L\) of a solenoid of length \(l\) and area of cross-section \(A\), with a fixed number of turns \(N\) increases as</p>]]></text></questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A solenoid has length \(l\), cross-sectional area \(A\), and a fixed total number of turns \(N\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The solenoid is treated as a long air-core solenoid (or with a core of constant permeability \(\mu\)) so that edge effects are neglected.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The self-inductance \(L\) of a solenoid is given by:<br/>\[L = \frac{\mu_0 N^2 A}{l}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(\mu_0\) and \(N\) are fixed constants, \(L\) is directly proportional to the cross-sectional area \(A\) and inversely proportional to the length \(l\):<br/>\[L \propto \frac{A}{l}\]<br/>Therefore, \(L\) increases when \(l\) decreases and \(A\) increases.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Decreasing \(l\) increases the turn density \(n = N/l\), and increasing \(A\) increases the magnetic flux linkage per unit current. Thus, \(L\) increases as \(l\) decreases and \(A\) increases.</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -165,15 +160,14 @@
   <answer fraction="0" format="html"><text><![CDATA[<p>\(l\) increases and \(A\) decreases.</p>]]></text></answer>
   <answer fraction="0" format="html"><text><![CDATA[<p>both \(l\) and \(A\) decrease.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_1</text></tag>
-    <tag><text>class:class_12</text></tag>
-    <tag><text>chapter:electromagnetic_induction</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>section:mcq-1</text></tag>
+    <tag><text>class:class-12</text></tag>
+    <tag><text>chapter:electromagnetic-induction</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:easy</text></tag>
-    <tag><text>blooms:understand</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:text</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -184,7 +178,7 @@
   <questiontext format="html"><text><![CDATA[<p>6.7 A metal plate is getting heated. It can be because</p>]]></text></questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A metal plate heats up when electrical energy is dissipated as thermal energy through Joule heating (\(P = I^2 R\)), either due to an externally driven electric current (direct or alternating) or due to induced eddy currents produced by a changing magnetic flux.</p><p><strong>Step 2: Evaluation of Each Condition</strong><br/>1. <em>Direct current passing through the plate:</em> A steady direct current flowing through a conductor of non-zero resistance dissipates heat at the rate \(I^2 R\), so the plate gets heated.<br/>2. <em>Plate placed in a time-varying magnetic field:</em> A time-varying magnetic field changes the magnetic flux through the plate, inducing circulating eddy currents inside the metal plate, which cause Joule heating.<br/>3. <em>Plate placed in a space-varying, time-independent magnetic field:</em> If the plate is stationary in a magnetic field that varies only in space and not in time, the magnetic flux through any loop in the plate remains constant (\(\frac{d\Phi}{dt} = 0\)). Hence, no eddy currents are induced and no heating occurs.<br/>4. <em>Either direct or alternating current passing through the plate:</em> Both direct current and alternating current dissipate electrical energy as heat (\(I_{\text{rms}}^2 R\)) when passing through a resistive metal plate.</p><p><strong>Step 3: Final Conclusion</strong><br/>The metal plate can get heated when a direct current passes through it, when it is placed in a time-varying magnetic field, or when a current (either direct or alternating) passes through it.</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>false</single>
   <shuffleanswers>true</shuffleanswers>
@@ -194,15 +188,14 @@
   <answer fraction="-50" format="html"><text><![CDATA[<p>it is placed in a space varying magnetic field, but does not vary with time.</p>]]></text></answer>
   <answer fraction="33.33333" format="html"><text><![CDATA[<p>a current (either direct or alternating) is passing through the plate.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_ii</text></tag>
-    <tag><text>class:class_12</text></tag>
-    <tag><text>chapter:electromagnetic_induction</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>section:mcq-ii</text></tag>
+    <tag><text>class:class-12</text></tag>
+    <tag><text>chapter:electromagnetic-induction</text></tag>
+    <tag><text>typology:multiple-correct</text></tag>
     <tag><text>difficulty:easy</text></tag>
-    <tag><text>blooms:understand</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:text</text></tag>
     <tag><text>multiconcept:true</text></tag>
@@ -213,7 +206,7 @@
   <questiontext format="html"><text><![CDATA[<p>6.8 An e.m.f is produced in a coil, which is not connected to an external voltage source. This can be due to</p>]]></text></questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>According to Faraday's law of electromagnetic induction, an e.m.f. \(\varepsilon = -\frac{d\Phi}{dt}\) is induced in a coil whenever the magnetic flux \(\Phi = \int \mathbf{B} \cdot d\mathbf{A}\) linked with the coil changes with time.</p><p><strong>Step 2: Evaluation of Each Condition</strong><br/>1. <em>Coil in a time-varying magnetic field:</em> As \(\mathbf{B}\) changes with time, the flux \(\Phi\) through the coil changes, inducing an e.m.f.<br/>2. <em>Coil moving in a time-varying magnetic field:</em> Both the motion of the coil and the time variation of \(\mathbf{B}\) can change the magnetic flux \(\Phi\) through the coil, inducing an e.m.f.<br/>3. <em>Coil moving in a constant magnetic field:</em> If the coil rotates in a uniform constant magnetic field (changing the orientation \(\theta\) between \(\mathbf{B}\) and \(\mathbf{A}\)) or translates into/out of a constant magnetic field region, the flux \(\Phi\) changes and an e.m.f. is induced.<br/>4. <em>Coil stationary in a spatially varying, time-independent magnetic field:</em> If both the coil and the magnetic field at every point are stationary in time, the flux \(\Phi\) through the coil remains constant (\(\frac{d\Phi}{dt} = 0\)), so no e.m.f. is induced.</p><p><strong>Step 3: Final Conclusion</strong><br/>An e.m.f. can be produced in the coil when it is in a time-varying magnetic field, moving in a time-varying magnetic field, or moving in a constant magnetic field.</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>false</single>
   <shuffleanswers>true</shuffleanswers>
@@ -223,15 +216,14 @@
   <answer fraction="33.33333" format="html"><text><![CDATA[<p>the coil moving in a constant magnetic field.</p>]]></text></answer>
   <answer fraction="-50" format="html"><text><![CDATA[<p>the coil is stationary in external spatially varying magnetic field, which does not change with time.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_ii</text></tag>
-    <tag><text>class:class_12</text></tag>
-    <tag><text>chapter:electromagnetic_induction</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>section:mcq-ii</text></tag>
+    <tag><text>class:class-12</text></tag>
+    <tag><text>chapter:electromagnetic-induction</text></tag>
+    <tag><text>typology:multiple-correct</text></tag>
     <tag><text>difficulty:medium</text></tag>
-    <tag><text>blooms:understand</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:text</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -242,7 +234,7 @@
   <questiontext format="html"><text><![CDATA[<p>6.9 The mutual inductance \(M_{12}\) of coil 1 with respect to coil 2</p>]]></text></questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Mutual inductance \(M_{12}\) between two coils is a purely geometric and medium-dependent quantity (determined by the number of turns, cross-sectional areas, separation, relative orientation, and magnetic permeability of the medium). By the reciprocity theorem, \(M_{12} = M_{21}\).</p><p><strong>Step 2: Evaluation of Each Statement</strong><br/>1. <em>Increases when they are brought nearer:</em> Bringing the coils closer increases the magnetic flux linkage between them per unit current, so \(M_{12}\) increases.<br/>2. <em>Depends on the current passing through the coils:</em> Since \(\Phi_{12} = M_{12} I_2\), the mutual inductance \(M_{12}\) is independent of the current in the coils (for a linear medium).<br/>3. <em>Increases when one of them is rotated about an axis:</em> Rotating one coil changes the relative angle between their axes; depending on the initial orientation, \(M_{12}\) may decrease (for instance, from coaxial to perpendicular, where \(M_{12} = 0\)) or remain unchanged, so it does not necessarily increase.<br/>4. <em>Is the same as \(M_{21}\) of coil 2 with respect to coil 1:</em> By the reciprocity theorem of mutual inductance, \(M_{12} = M_{21}\) always holds.</p><p><strong>Step 3: Final Conclusion</strong><br/>The mutual inductance \(M_{12}\) increases when the two coils are brought nearer and is equal to \(M_{21}\) of coil 2 with respect to coil 1.</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>false</single>
   <shuffleanswers>true</shuffleanswers>
@@ -252,15 +244,14 @@
   <answer fraction="-50" format="html"><text><![CDATA[<p>increases when one of them is rotated about an axis.</p>]]></text></answer>
   <answer fraction="50" format="html"><text><![CDATA[<p>is the same as \(M_{21}\) of coil 2 with respect to coil 1.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_ii</text></tag>
-    <tag><text>class:class_12</text></tag>
-    <tag><text>chapter:electromagnetic_induction</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>section:mcq-ii</text></tag>
+    <tag><text>class:class-12</text></tag>
+    <tag><text>chapter:electromagnetic-induction</text></tag>
+    <tag><text>typology:multiple-correct</text></tag>
     <tag><text>difficulty:medium</text></tag>
-    <tag><text>blooms:understand</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:text</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -271,7 +262,7 @@
   <questiontext format="html"><text><![CDATA[<p>6.10 A circular coil expands radially in a region of magnetic field and no electromotive force is produced in the coil. This can be because</p>]]></text></questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>As the circular coil expands radially, its area \(A\) increases with time (\(\frac{dA}{dt} &gt; 0\)). The magnetic flux through the coil is \(\Phi = B_\perp A\), where \(B_\perp\) is the component of the magnetic field perpendicular to the plane of the coil. For no e.m.f. to be induced, the rate of change of flux must be zero:<br/>\[\varepsilon = -\frac{d\Phi}{dt} = -\left(B_\perp \frac{dA}{dt} + A \frac{dB_\perp}{dt}\right) = 0\]</p><p><strong>Step 2: Evaluation of Each Condition</strong><br/>1. <em>Magnetic field is constant:</em> If a constant magnetic field has a non-zero perpendicular component \(B_\perp\), then \(\frac{d\Phi}{dt} = B_\perp \frac{dA}{dt} \neq 0\), which induces an e.m.f.<br/>2. <em>Magnetic field is in the same plane as the circular coil and may or may not vary:</em> Here \(B_\perp = 0\) at all times, so \(\Phi = 0\) always and \(\frac{d\Phi}{dt} = 0\) regardless of whether the field varies.<br/>3. <em>Magnetic field has a perpendicular component whose magnitude is decreasing suitably:</em> If \(B_\perp\) decreases such that \(B_\perp A = \text{constant}\) (i.e., \(B_\perp \frac{dA}{dt} + A \frac{dB_\perp}{dt} = 0\)), the net flux remains constant and no e.m.f. is induced.<br/>4. <em>Constant magnetic field in the perpendicular direction:</em> Here \(B_\perp = \text{constant} \neq 0\), so \(\Phi = B_\perp A\) increases as \(A\) increases, inducing a non-zero e.m.f.</p><p><strong>Step 3: Final Conclusion</strong><br/>No e.m.f. is produced in the expanding circular coil either when the magnetic field lies in the same plane as the coil (whether varying or not) or when the perpendicular component of the magnetic field decreases suitably so as to keep the magnetic flux constant.</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>false</single>
   <shuffleanswers>true</shuffleanswers>
@@ -281,15 +272,14 @@
   <answer fraction="50" format="html"><text><![CDATA[<p>the magnetic field has a perpendicular (to the plane of the coil) component whose magnitude is decreasing suitably.</p>]]></text></answer>
   <answer fraction="-50" format="html"><text><![CDATA[<p>there is a constant magnetic field in the perpendicular (to the plane of the coil) direction.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_ii</text></tag>
-    <tag><text>class:class_12</text></tag>
-    <tag><text>chapter:electromagnetic_induction</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>section:mcq-ii</text></tag>
+    <tag><text>class:class-12</text></tag>
+    <tag><text>chapter:electromagnetic-induction</text></tag>
+    <tag><text>typology:multiple-correct</text></tag>
     <tag><text>difficulty:medium</text></tag>
-    <tag><text>blooms:analyze</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:text</text></tag>
     <tag><text>multiconcept:false</text></tag>

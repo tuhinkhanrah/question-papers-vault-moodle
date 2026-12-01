@@ -75,3 +75,61 @@ instead of `all` to limit the migration. The checkpointed migration remains
 the default when `--legacy-years` is omitted. Continue checkpointed runs with
 the same extraction settings (including `--mode agent` for checkpoints created
 by the agent backend).
+
+## NEET previous-paper grading correction
+
+The 2026-11-30 correction sets the Moodle retry penalty to zero and changes
+zero-fraction distractors to -25 for single-choice NEET previous-paper
+questions with at least one marked correct answer. Positive fractions remain
+unchanged. The one question without a marked answer retains zero fractions
+until its answer key is reviewed. This does not verify the extracted questions,
+keys, or historical paper rules, and does not apply to NCERT Exemplar XML.
+
+The [migration audit](previous-year-question-bank/neet-ug/neet-grading-migration-20261130.json)
+records before/after hashes for the final and checkpoint batch XMLs. The 17
+affected completed checkpoints record the transformation and updated final
+hash; original AI response files remain unchanged. The audit identifies the
+verified original backup in the session workspace: copy that archive to durable
+storage before the workspace is removed. Review the exceptional answer keys and
+the paper-specific grading before importing.
+
+## NCERT Exemplar retry penalty correction
+
+The 2026-11-30 [Exemplar penalty audit](ncert-exemplar-question-bank/exemplar-penalty-migration-20261130.json)
+records setting Moodle retry penalties to zero in final and checkpoint batch
+XMLs. Answer fractions and question types were not changed. Completed
+checkpoint hashes were updated, and the original AI responses remain unchanged.
+The audit identifies the verified pre-correction backup in the session
+workspace; copy it to durable storage before the workspace is removed. This
+does not change questions already imported into Moodle.
+
+## Bloom tag removal
+
+The 2026-11-30 [tag removal audit](blooms-tag-removal-20261130.json) records
+the removal of `blooms:*` tags from final and checkpoint batch XMLs. Completed
+checkpoint hashes were updated, with the transformation recorded in each
+checkpoint. For NEET previous-paper outputs, this occurred after the grading
+correction above. For NCERT Exemplar outputs, it occurred before the penalty
+correction above; its recorded after-hashes therefore describe the earlier state.
+Original AI response files remain unchanged and can still contain these tags.
+The audit identifies the verified pre-removal backup in the session workspace;
+copy it to durable storage before the workspace is removed. Existing Moodle
+imports are not changed by this migration.
+
+## Tag normalization
+
+The 2026-11-30 [tag normalization audit](tag-normalization-20261130.json)
+records kebab-case tag changes in final and checkpoint batch XMLs. Legacy
+single-choice labels use `typology:standard-mcq` as a broad fallback for these
+existing question banks; it is not a question-generation catalog type. Legacy
+`numerical` MCQs use `typology:calculation-mcq`, including questions asking
+for a count. Multi-response and matching formats retain distinct typologies.
+The audit lists questions with missing or ambiguous legacy typologies under
+`typology_review`; those labels were not guessed.
+
+The audit's before-hashes follow the earlier corrections above. Those audits'
+after-hashes describe intermediate states. Completed checkpoint hashes and
+migration histories were updated; original AI responses and Moodle imports
+remain unchanged. The verified pre-normalization backup is in the session
+workspace as recorded in the audit; copy it to durable storage before the
+workspace is removed.

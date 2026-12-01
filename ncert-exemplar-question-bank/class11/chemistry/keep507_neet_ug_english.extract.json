@@ -79,5 +79,37 @@
       "attempt_count": 1
     }
   ],
-  "final_sha256": "8245baf81780fb904c00a839101dfcee92f1bf9c3d023724b99bc5cec226afa0"
+  "final_sha256": "eb8fc29367f6962474523c07f65bec0409d35dfac942d729f7c084bb5d68d63c",
+  "content_migrations": [
+    {
+      "kind": "remove-blooms-tags",
+      "audit": "../../../blooms-tag-removal-20261130.json",
+      "before_sha256": "8245baf81780fb904c00a839101dfcee92f1bf9c3d023724b99bc5cec226afa0",
+      "after_sha256": "31f13b7378bb2e642dda819d3ac56e9f292111bd409ba482ff71770edebff96f",
+      "changed_batches": [
+        "pages_1_5.xml",
+        "pages_6_10.xml"
+      ]
+    },
+    {
+      "kind": "zero-exemplar-retry-penalty",
+      "audit": "../../exemplar-penalty-migration-20261130.json",
+      "before_sha256": "31f13b7378bb2e642dda819d3ac56e9f292111bd409ba482ff71770edebff96f",
+      "after_sha256": "7e139cb1770673ca8e2e6413ce7be2637c075ad678797c13bd5031b9762302d1",
+      "changed_batches": [
+        "pages_1_5.xml",
+        "pages_6_10.xml"
+      ]
+    },
+    {
+      "kind": "normalize-tags-and-legacy-typology",
+      "audit": "../../../tag-normalization-20261130.json",
+      "before_sha256": "7e139cb1770673ca8e2e6413ce7be2637c075ad678797c13bd5031b9762302d1",
+      "after_sha256": "eb8fc29367f6962474523c07f65bec0409d35dfac942d729f7c084bb5d68d63c",
+      "changed_batches": [
+        "pages_1_5.xml",
+        "pages_6_10.xml"
+      ]
+    }
+  ]
 }

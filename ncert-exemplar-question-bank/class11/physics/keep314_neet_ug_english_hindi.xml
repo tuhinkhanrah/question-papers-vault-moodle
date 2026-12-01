@@ -14,7 +14,7 @@
 <p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>सर्वसमिका \(\cos(-\theta) = \cos(\theta)\) का उपयोग करके विस्थापन समीकरण को इस प्रकार लिखने पर:<br/>\(y = 3 \cos \left( 2\omega t - \frac{\pi}{4} \right)\)<br/>इसकी तुलना सरल आवर्त गति के मानक रूप \(y = A \cos(\omega' t + \phi)\) से करने पर, हमें आयाम \(A = 3\), प्रभावी कोणीय आवृत्ति \(\omega' = 2\omega\), तथा प्रारंभिक कला \(\phi = -\frac{\pi}{4}\) प्राप्त होती है।<br/>अतः दोलन का आवर्तकाल है:<br/>\(T = \frac{2\pi}{\omega'} = \frac{2\pi}{2\omega} = \frac{\pi}{\omega}\)</p>
 <p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि विस्थापन एक एकल नियत कोणीय आवृत्ति \(2\omega\) के साथ ज्यावक्रीय रूप से बदलता है, इसलिए त्वरण \(a = -\omega'^2 y = -4\omega^2 y\) सीधे \(-y\) के अनुक्रमानुपाती है। अतः गति \(\frac{\pi}{\omega}\) आवर्तकाल वाली सरल आवर्त गति है।</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -24,16 +24,15 @@
   <answer fraction="0" format="html"><text><![CDATA[<p>periodic but not simple harmonic.</p>]]></text></answer>
   <answer fraction="0" format="html"><text><![CDATA[<p>non-periodic.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>lang:hi</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_i</text></tag>
-    <tag><text>class:class_11</text></tag>
+    <tag><text>section:mcq-i</text></tag>
+    <tag><text>class:class-11</text></tag>
     <tag><text>chapter:oscillations</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:easy</text></tag>
-    <tag><text>blooms:apply</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:equation</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -54,7 +53,7 @@
 <p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>दिए गए समीकरण का विस्तार करने पर:<br/>\(y = \frac{3\sin\omega t - \sin 3\omega t}{4}\)<br/>माना \(T = \frac{2\pi}{\omega}\)। \(t\) के स्थान पर \(t + T\) रखने पर:<br/>\(y\left(t + \frac{2\pi}{\omega}\right) = \frac{3\sin(\omega t + 2\pi) - \sin(3\omega t + 6\pi)}{4} = \frac{3\sin\omega t - \sin 3\omega t}{4} = y(t)\)<br/>अतः गति \(\frac{2\pi}{\omega}\) आवर्तकाल के साथ आवर्ती है।<br/>\(t\) के सापेक्ष \(y\) का दो बार अवकलन करने पर:<br/>\(\frac{dy}{dt} = \frac{3\omega \cos\omega t - 3\omega \cos 3\omega t}{4}\)<br/>\(\frac{d^2y}{dt^2} = \frac{-3\omega^2 \sin\omega t + 9\omega^2 \sin 3\omega t}{4}\)<br/>स्पष्टतः, \(\frac{d^2y}{dt^2}\), \(-y\) के अनुक्रमानुपाती नहीं है।</p>
 <p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \(y(t)\) प्रत्येक \(\frac{2\pi}{\omega}\) अंतराल के बाद स्वयं को दोहराता है लेकिन इसका त्वरण \(-y\) के अनुक्रमानुपाती नहीं है, इसलिए गति आवर्ती है परंतु सरल आवर्त नहीं है।</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -64,16 +63,15 @@
   <answer fraction="0" format="html"><text><![CDATA[<p>simple harmonic with period \(2\pi / \omega\)</p>]]></text></answer>
   <answer fraction="0" format="html"><text><![CDATA[<p>simple harmonic with period \(\pi / \omega\)</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>lang:hi</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_i</text></tag>
-    <tag><text>class:class_11</text></tag>
+    <tag><text>section:mcq-i</text></tag>
+    <tag><text>class:class-11</text></tag>
     <tag><text>chapter:oscillations</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:medium</text></tag>
-    <tag><text>blooms:analyze</text></tag>
     <tag><text>calculation:moderate</text></tag>
     <tag><text>media:equation</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -90,7 +88,7 @@
 <p><strong>चरण 2: मूल्यांकन</strong><br/>दिए गए संबंधों का परीक्षण करने पर:<br/>- \(a_x = +2x\): त्वरण विस्थापन की ही दिशा में है (धनात्मक आनुपातिकता), इसलिए कण दोलन करने के बजाय माध्य स्थिति से दूर चला जाता है।<br/>- \(a_x = +2x^2\) तथा \(a_x = -2x^2\): त्वरण \(x^2\) पर अरेखीय रूप से निर्भर करता है, जो सरल आवर्त गति की रैखिकता की शर्त का उल्लंघन करता है।<br/>- \(a_x = -2x\): त्वरण \(x\) में रैखिक है तथा इसका आनुपातिकता नियतांक ऋणात्मक (\(-\omega^2 = -2\)) है, जिसका अर्थ है कि यह सदैव माध्य स्थिति \(x = 0\) की ओर दिष्ट होता है।</p>
 <p><strong>चरण 3: अंतिम निष्कर्ष</strong><br/>अतः, \(a_x = -2x\) का पालन करने वाला कण सरल आवर्त गति कर रहा है।</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -100,16 +98,15 @@
   <answer fraction="0" format="html"><text><![CDATA[<p>\(a_x = -2x^2\)</p>]]></text></answer>
   <answer fraction="100" format="html"><text><![CDATA[<p>\(a_x = -2x\)</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>lang:hi</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_i</text></tag>
-    <tag><text>class:class_11</text></tag>
+    <tag><text>section:mcq-i</text></tag>
+    <tag><text>class:class-11</text></tag>
     <tag><text>chapter:oscillations</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:easy</text></tag>
-    <tag><text>blooms:understand</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:equation</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -130,7 +127,7 @@
 <p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>दोलन करते हुए द्रव स्तंभ का कुल द्रव्यमान \(m = A L \rho\) है।<br/>प्रत्यानयन बल है:<br/>\(F = -2A\rho g y\)<br/>अतः द्रव स्तंभ का त्वरण है:<br/>\(a = \frac{F}{m} = \frac{-2A\rho g y}{AL\rho} = -\left(\frac{2g}{L}\right) y\)<br/>चूँकि \(a = -\omega^2 y\) जहाँ \(\omega^2 = \frac{2g}{L}\), इसलिए यह गति सरल आवर्त है जिसका आवर्तकाल है:<br/>\(T = 2\pi \sqrt{\frac{L}{2g}}\)</p>
 <p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>ध्यान दें कि त्वरण और आवर्तकाल के व्यंजक में \(\rho\) पूर्णतः निरस्त हो जाता है। अतः गति सरल आवर्त है और आवर्तकाल द्रव के घनत्व से स्वतंत्र है।</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -140,16 +137,15 @@
   <answer fraction="100" format="html"><text><![CDATA[<p>simple harmonic and time period is independent of the density of the liquid.</p>]]></text></answer>
   <answer fraction="0" format="html"><text><![CDATA[<p>simple harmonic and time-period is directly proportional to the density of the liquid.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>lang:hi</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_i</text></tag>
-    <tag><text>class:class_11</text></tag>
+    <tag><text>section:mcq-i</text></tag>
+    <tag><text>class:class-11</text></tag>
     <tag><text>chapter:oscillations</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:easy</text></tag>
-    <tag><text>blooms:understand</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:text</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -170,7 +166,7 @@
 <p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>दोनों समीकरणों का वर्ग करके उन्हें जोड़ने पर:<br/>\(x^2 + y^2 = (a \cos \omega t)^2 + (a \sin \omega t)^2\)<br/>\(x^2 + y^2 = a^2 (\cos^2 \omega t + \sin^2 \omega t)\)<br/>\(x^2 + y^2 = a^2\)</p>
 <p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>प्राप्त समीकरण \(x^2 + y^2 = a^2\) समय \(t\) से स्वतंत्र है और मूल बिंदु पर केंद्रित \(a\) त्रिज्या के वृत्त को निरूपित करता है। अतः कण का प्रक्षेप-पथ एक वृत्त है।</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -180,16 +176,15 @@
   <answer fraction="100" format="html"><text><![CDATA[<p>a circle.</p>]]></text></answer>
   <answer fraction="0" format="html"><text><![CDATA[<p>a straight line.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>lang:hi</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_i</text></tag>
-    <tag><text>class:class_11</text></tag>
+    <tag><text>section:mcq-i</text></tag>
+    <tag><text>class:class-11</text></tag>
     <tag><text>chapter:oscillations</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:easy</text></tag>
-    <tag><text>blooms:apply</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:equation</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -210,7 +205,7 @@
 <p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(a = A \cos \phi\) और \(b = A \sin \phi\) मानकर, वर्ग करने और जोड़ने पर प्राप्त होता है:<br/>\(a^2 + b^2 = A^2 (\cos^2 \phi + \sin^2 \phi) = A^2 \implies A = \sqrt{a^2 + b^2}\)<br/>विस्थापन संबंध में \(a\) और \(b\) को प्रतिस्थापित करने पर:<br/>\(y = A \cos \phi \sin \omega t + A \sin \phi \cos \omega t = A \sin(\omega t + \phi) = \sqrt{a^2 + b^2} \sin(\omega t + \phi)\)</p>
 <p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>समीकरण \(y = \sqrt{a^2 + b^2} \sin(\omega t + \phi)\) कोणीय आवृत्ति \(\omega\) का एक एकल ज्यावक्रीय फलन है। अतः गति \(\sqrt{a^2 + b^2}\) आयाम वाली सरल आवर्त गति (S.H.M.) है।</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -220,16 +215,15 @@
   <answer fraction="0" format="html"><text><![CDATA[<p>The motion is S.H.M. with amplitude \(a^2 + b^2\).</p>]]></text></answer>
   <answer fraction="100" format="html"><text><![CDATA[<p>The motion is S.H.M. with amplitude \(\sqrt{a^2 + b^2}\).</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>lang:hi</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_i</text></tag>
-    <tag><text>class:class_11</text></tag>
+    <tag><text>section:mcq-i</text></tag>
+    <tag><text>class:class-11</text></tag>
     <tag><text>chapter:oscillations</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:easy</text></tag>
-    <tag><text>blooms:apply</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:equation</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -252,7 +246,7 @@
 <p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>चूँकि \(L_A = L_C\), इसलिए लोलक C की स्वाभाविक आवृत्ति लोलक A के बराबर (\(\nu_C = \nu_A\)) है।<br/>लोलक B के लिए, \(L_B < L_A \implies \nu_B > \nu_A\)।<br/>लोलक D के लिए, \(L_D > L_A \implies \nu_D < \nu_A\)।<br/>जब A दोलन करता है, तो यह प्रत्यास्थ आधार के माध्यम से B, C और D पर \(\nu_A\) आवृत्ति का आवर्ती प्रणोदित बल लगाता है। चूँकि \(\nu_C = \nu_A\) है, इसलिए लोलक C प्रणोदित बल के साथ अनुनाद में होता है।</p>
 <p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अनुनाद के कारण लोलक C को ऊर्जा का स्थानांतरण सर्वाधिक दक्षता से होता है, इसलिए C अधिकतम आयाम से कंपन करेगा।</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -262,16 +256,15 @@
   <answer fraction="0" format="html"><text><![CDATA[<p>B will vibrate with maximum amplitude.</p>]]></text></answer>
   <answer fraction="0" format="html"><text><![CDATA[<p>All the four will oscillate with equal amplitude.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>lang:hi</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_i</text></tag>
-    <tag><text>class:class_11</text></tag>
+    <tag><text>section:mcq-i</text></tag>
+    <tag><text>class:class-11</text></tag>
     <tag><text>chapter:oscillations</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:easy</text></tag>
-    <tag><text>blooms:understand</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:diagram</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -294,7 +287,7 @@
 <p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>कोणीय चाल की गणना करने पर:<br/>\(\omega = \frac{2\pi}{T} = \frac{2\pi}{30}\text{ rad/s}\)<br/>समय \(t\) पर, त्रिज्या सदिश धनात्मक \(y\)-अक्ष से धनात्मक \(x\)-अक्ष की ओर \(\theta = \omega t = \frac{2\pi t}{30}\) कोण बनाता है।<br/>अतः \(x\)-प्रक्षेप है:<br/>\(x(t) = B \sin \left(\frac{2\pi t}{30}\right)\)</p>
 <p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(t = 0\) पर \(x(0) = 0\) है, तथा \(t\) के \(0\) से थोड़ा बढ़ने पर \((0, B)\) से दक्षिणावर्त चलने से \(x(t)\) धनात्मक हो जाता है, जो \(x(t) = B \sin \left(\frac{2\pi t}{30}\right)\) से मेल खाता है।</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -304,16 +297,15 @@
   <answer fraction="0" format="html"><text><![CDATA[<p>\(x(t) = \mathrm{B}\sin \left(\frac{\pi t}{15} +\frac{\pi}{2}\right).\)</p>]]></text></answer>
   <answer fraction="0" format="html"><text><![CDATA[<p>\(x(t) = \mathrm{B}\cos \left(\frac{\pi t}{15} +\frac{\pi}{2}\right).\)</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>lang:hi</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_i</text></tag>
-    <tag><text>class:class_11</text></tag>
+    <tag><text>section:mcq-i</text></tag>
+    <tag><text>class:class-11</text></tag>
     <tag><text>chapter:oscillations</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:medium</text></tag>
-    <tag><text>blooms:apply</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:diagram</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -330,7 +322,7 @@
 <p><strong>चरण 2: मूल्यांकन</strong><br/>\(x = a \cos(\alpha^2 t^2)\) में कोज्या फलन \(-1\) और \(+1\) के बीच परिबद्ध है, इसलिए \(x\) का मान \(x = 0\) के परितः \(-a\) और \(+a\) के बीच आगे-पीछे दोलन करता है। अतः गति दोलनी है।<br/>परंतु किसी भी नियत \(T > 0\) के लिए \(\alpha^2 (t + T)^2 = \alpha^2 t^2 + 2\alpha^2 t T + \alpha^2 T^2\) का मान \(t\) पर निर्भर करता है और इसमें \(2\pi\) के किसी नियत गुणज की वृद्धि नहीं होती। इसलिए किसी भी नियत \(T\) के लिए \(x(t + T) \neq x(t)\) होगा, अतः गति आवर्ती नहीं है।</p>
 <p><strong>चरण 3: अंतिम निष्कर्ष</strong><br/>अतः गति दोलनी है परंतु आवर्ती नहीं है।</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -340,16 +332,15 @@
   <answer fraction="100" format="html"><text><![CDATA[<p>oscillatory but not periodic.</p>]]></text></answer>
   <answer fraction="0" format="html"><text><![CDATA[<p>neither periodic nor oscillatory.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>lang:hi</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_i</text></tag>
-    <tag><text>class:class_11</text></tag>
+    <tag><text>section:mcq-i</text></tag>
+    <tag><text>class:class-11</text></tag>
     <tag><text>chapter:oscillations</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:medium</text></tag>
-    <tag><text>blooms:analyze</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:equation</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -370,7 +361,7 @@
 <p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(a_{\max}\) को \(v_{\max}\) से विभाजित करने पर:<br/>\(\omega = \frac{a_{\max}}{v_{\max}} = \frac{60\text{ cm/s}^2}{30\text{ cm/s}} = 2\text{ rad/s}\)<br/>अब, आवर्तकाल की गणना करने पर:<br/>\(T = \frac{2\pi}{\omega} = \frac{2\pi}{2} = \pi\text{ s}\)</p>
 <p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(\frac{a_{\max}}{v_{\max}}\) का मात्रक \(\text{s}^{-1}\) है, इसलिए \(T\) का मात्रक सेकंड है। अतः दोलन का आवर्तकाल \(\pi\text{ s}\) है।</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -380,16 +371,15 @@
   <answer fraction="0" format="html"><text><![CDATA[<p>\(2\pi\text{ s}\)</p>]]></text></answer>
   <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{\pi}{t}\text{ s}\)</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>lang:hi</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_i</text></tag>
-    <tag><text>class:class_11</text></tag>
+    <tag><text>section:mcq-i</text></tag>
+    <tag><text>class:class-11</text></tag>
     <tag><text>chapter:oscillations</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:easy</text></tag>
-    <tag><text>blooms:apply</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:text</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -412,7 +402,7 @@
 <p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>अलग-अलग आवृत्तियों से:<br/>\(k_1 = 4\pi^2 m \nu_1^2\) तथा \(k_2 = 4\pi^2 m \nu_2^2\)<br/>संयुक्त निकाय के लिए:<br/>\(\nu = \frac{1}{2\pi}\sqrt{\frac{k_1 + k_2}{m}} = \frac{1}{2\pi}\sqrt{\frac{4\pi^2 m (\nu_1^2 + \nu_2^2)}{m}} = \sqrt{\nu_1^2 + \nu_2^2}\)</p>
 <p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>संयुक्त आवृत्ति \(\sqrt{\nu_1^2 + \nu_2^2}\) की विमा आवृत्ति के समान है और यह \(\nu_1\) तथा \(\nu_2\) दोनों से अधिक है, जो अधिक कठोर समानांतर स्प्रिंग संयोजन के लिए अपेक्षित है।</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -422,16 +412,15 @@
   <answer fraction="0" format="html"><text><![CDATA[<p>\(\left(\frac{1}{\nu_1} + \frac{1}{\nu_2}\right)^{-1}\).</p>]]></text></answer>
   <answer fraction="0" format="html"><text><![CDATA[<p>\(\sqrt{\nu_1^2 - \nu_2^2}\).</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>lang:hi</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_i</text></tag>
-    <tag><text>class:class_11</text></tag>
+    <tag><text>section:mcq-i</text></tag>
+    <tag><text>class:class-11</text></tag>
     <tag><text>chapter:oscillations</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:medium</text></tag>
-    <tag><text>blooms:apply</text></tag>
     <tag><text>calculation:moderate</text></tag>
     <tag><text>media:diagram</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -448,7 +437,7 @@
 <p><strong>चरण 2: मूल्यांकन</strong><br/>पृथ्वी अपनी अक्ष के परितः प्रत्येक 24 घंटे में एक पूर्ण घूर्णन पूरा करती है, इसलिए इसकी गति की अवस्था 24 घंटे के निश्चित अंतराल के बाद दोहराती है। अतः यह एक आवर्ती गति है।<br/>परंतु घूर्णन एक ही दिशा में निरंतर वृत्तीय गति है, न कि किसी साम्य स्थिति के परितः आगे-पीछे की दोलनी गति। इसलिए यह सरल आवर्त गति नहीं है।</p>
 <p><strong>चरण 3: अंतिम निष्कर्ष</strong><br/>अतः पृथ्वी का अपनी अक्ष के परितः घूर्णन आवर्ती गति है, तथा विशेष रूप से यह आवर्ती है परंतु सरल आवर्त गति नहीं है।</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>false</single>
   <shuffleanswers>true</shuffleanswers>
@@ -458,16 +447,15 @@
   <answer fraction="50" format="html"><text><![CDATA[<p>periodic but not simple harmonic motion.</p>]]></text></answer>
   <answer fraction="-50" format="html"><text><![CDATA[<p>non-periodic motion.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>lang:hi</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_ii</text></tag>
-    <tag><text>class:class_11</text></tag>
+    <tag><text>section:mcq-ii</text></tag>
+    <tag><text>class:class-11</text></tag>
     <tag><text>chapter:oscillations</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>typology:multiple-correct</text></tag>
     <tag><text>difficulty:easy</text></tag>
-    <tag><text>blooms:understand</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:text</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -484,7 +472,7 @@
 <p><strong>चरण 2: मूल्यांकन</strong><br/>चूँकि प्रत्यानयन बल विस्थापन \(x\) के सीधे अनुक्रमानुपाती है और निम्नतम साम्य बिंदु की ओर दिष्ट है, इसलिए यह गति सरल आवर्त गति (S.H.M.) है।<br/>इसके अतिरिक्त, प्रत्येक सरल आवर्त गति एक निश्चित आवर्तकाल \(T = 2\pi\sqrt{\frac{R}{g}}\) (शुद्ध फिसलन के लिए; या लोटनी गति के लिए प्रभावी जड़त्व गुणक सहित) के बाद स्वयं को दोहराती है, इसलिए यह एक आवर्ती गति भी है।</p>
 <p><strong>चरण 3: अंतिम निष्कर्ष</strong><br/>अतः बॉल बेयरिंग की गति सरल आवर्त गति तथा आवर्ती गति दोनों है।</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>false</single>
   <shuffleanswers>true</shuffleanswers>
@@ -494,16 +482,15 @@
   <answer fraction="50" format="html"><text><![CDATA[<p>periodic motion.</p>]]></text></answer>
   <answer fraction="-50" format="html"><text><![CDATA[<p>periodic but not S.H.M.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>lang:hi</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_ii</text></tag>
-    <tag><text>class:class_11</text></tag>
+    <tag><text>section:mcq-ii</text></tag>
+    <tag><text>class:class-11</text></tag>
     <tag><text>chapter:oscillations</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>typology:multiple-correct</text></tag>
     <tag><text>difficulty:easy</text></tag>
-    <tag><text>blooms:understand</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:text</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -526,7 +513,7 @@
 <p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>- \(t = 0\text{ s}\) और \(t = 2\text{ s}\) की तुलना: \(\Delta t = 2\text{ s} = \frac{T}{2}\), इसलिए कला में \(\pi\) का अंतर है (विपरीत चरम स्थितियाँ)।<br/>- \(t = 2\text{ s}\) और \(t = 6\text{ s}\) की तुलना: \(\Delta t = 6 - 2 = 4\text{ s} = T\), इसलिए दोनों स्थितियों में दोलक ऋणात्मक चरम पर है और कला समान है।<br/>- \(t = 1\text{ s}\) और \(t = 7\text{ s}\) की तुलना: \(\Delta t = 7 - 1 = 6\text{ s} = 1.5T\), इसलिए वेगों के चिह्न विपरीत हैं (कला में \(\pi\) का अंतर)।<br/>- \(t = 1\text{ s}\) और \(t = 5\text{ s}\) की तुलना: \(\Delta t = 5 - 1 = 4\text{ s} = T\), इसलिए दोनों स्थितियों में कण \(x = 0\) पर है और ऋणात्मक दिशा में गति कर रहा है, अर्थात कला समान है।</p>
 <p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः दोलक की कला \(t = 2\text{ s}\) और \(t = 6\text{ s}\) पर, तथा \(t = 1\text{ s}\) और \(t = 5\text{ s}\) पर समान है।</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>false</single>
   <shuffleanswers>true</shuffleanswers>
@@ -536,16 +523,15 @@
   <answer fraction="-50" format="html"><text><![CDATA[<p>Phase of the oscillator is same at \(t = 1\text{ s}\) and \(t = 7\text{ s}\).</p>]]></text></answer>
   <answer fraction="50" format="html"><text><![CDATA[<p>Phase of the oscillator is same at \(t = 1\text{ s}\) and \(t = 5\text{ s}\).</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>lang:hi</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_ii</text></tag>
-    <tag><text>class:class_11</text></tag>
+    <tag><text>section:mcq-ii</text></tag>
+    <tag><text>class:class-11</text></tag>
     <tag><text>chapter:oscillations</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>typology:multiple-correct</text></tag>
     <tag><text>difficulty:medium</text></tag>
-    <tag><text>blooms:analyze</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:graph</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -562,7 +548,7 @@
 <p><strong>चरण 2: मूल्यांकन</strong><br/>- प्रत्यानयन बल: \(F = -kx\) माध्य स्थिति से विस्थापन के सीधे अनुक्रमानुपाती तथा इसके विपरीत होता है। यह सत्य है।<br/>- गति की आवर्तिता: चूँकि \(T = \frac{2\pi}{\omega}\) के लिए \(x(t + T) = x(t)\) है, इसलिए गति आवर्ती है। यह सत्य है।<br/>- त्वरण: \(a = -\omega^2 x\) विस्थापन \(x\) और समय \(t\) के साथ निरंतर बदलता रहता है, अतः यह नियत नहीं है। यह असत्य है।<br/>- वेग की आवर्तिता: चूँकि \(v(t) = A\omega\cos(\omega t + \phi)\) भी \(T = \frac{2\pi}{\omega}\) आवर्तकाल से दोहराता है, इसलिए वेग आवर्ती है। यह सत्य है।</p>
 <p><strong>चरण 3: अंतिम निष्कर्ष</strong><br/>अतः सत्य कथन ये हैं कि लगने वाला बल माध्य स्थिति से विस्थापन के अनुक्रमानुपाती तथा विपरीत होता है, गति आवर्ती है, और वेग आवर्ती है।</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>false</single>
   <shuffleanswers>true</shuffleanswers>
@@ -572,16 +558,15 @@
   <answer fraction="-50" format="html"><text><![CDATA[<p>Acceleration of the oscillator is constant.</p>]]></text></answer>
   <answer fraction="33.33333" format="html"><text><![CDATA[<p>The velocity is periodic.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>lang:hi</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_ii</text></tag>
-    <tag><text>class:class_11</text></tag>
+    <tag><text>section:mcq-ii</text></tag>
+    <tag><text>class:class-11</text></tag>
     <tag><text>chapter:oscillations</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>typology:multiple-correct</text></tag>
     <tag><text>difficulty:easy</text></tag>
-    <tag><text>blooms:understand</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:text</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -604,7 +589,7 @@
 <p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>- \(t = \frac{3T}{4}\) पर, \(x = 0\), इसलिए \(F = -k(0) = 0\)। अतः बल शून्य है।<br/>- \(t = \frac{4T}{4} = T\) पर, \(|x| = A\), इसलिए त्वरण का परिमाण \(|a| = \omega^2 A\) अधिकतम है।<br/>- \(t = \frac{T}{4}\) पर, \(x = 0\), इसलिए चाल \(|v| = \omega A\) अधिकतम है।<br/>- \(t = \frac{T}{2}\) पर, \(|x| = A\), इसलिए स्थितिज ऊर्जा \(U = \frac{1}{2}kA^2\) अधिकतम है जबकि गतिज ऊर्जा \(K = 0\) है; ये बराबर नहीं हैं।</p>
 <p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः सत्य कथन ये हैं कि \(t = \frac{3T}{4}\) पर बल शून्य है, \(t = \frac{4T}{4}\) पर त्वरण अधिकतम है, तथा \(t = \frac{T}{4}\) पर वेग अधिकतम है।</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>false</single>
   <shuffleanswers>true</shuffleanswers>
@@ -614,16 +599,15 @@
   <answer fraction="33.33333" format="html"><text><![CDATA[<p>The velocity is maximum at \(t = \frac{T}{4}\).</p>]]></text></answer>
   <answer fraction="-50" format="html"><text><![CDATA[<p>The P.E. is equal to K.E. of oscillation at \(t = \frac{T}{2}\).</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>lang:hi</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_ii</text></tag>
-    <tag><text>class:class_11</text></tag>
+    <tag><text>section:mcq-ii</text></tag>
+    <tag><text>class:class-11</text></tag>
     <tag><text>chapter:oscillations</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>typology:multiple-correct</text></tag>
     <tag><text>difficulty:medium</text></tag>
-    <tag><text>blooms:analyze</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:graph</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -644,7 +628,7 @@
 <p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. प्रति चक्र औसत कुल ऊर्जा: चूँकि \(E = K_{\max}\) नियत है, इसलिए \(\langle E \rangle = K_{\max}\)। सत्य।<br/>2. प्रति चक्र औसत गतिज ऊर्जा: \(\langle K \rangle = K_{\max}\langle \cos^2(\omega t) \rangle = \frac{1}{2}K_{\max}\)। सत्य।<br/>3. एक पूर्ण चक्र में माध्य वेग: \(\langle v \rangle = v_{\max}\langle \cos(\omega t) \rangle = 0\) (एक पूर्ण चक्र में कुल विस्थापन शून्य होता है), न कि \(\frac{2}{\pi}v_{\max}\)। असत्य।<br/>4. वर्ग माध्य मूल वेग: \(v_{\text{rms}} = \sqrt{\langle v^2 \rangle} = \sqrt{v_{\max}^2 \langle \cos^2(\omega t) \rangle} = \frac{v_{\max}}{\sqrt{2}}\)। सत्य।</p>
 <p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः सरल आवर्त गति में, प्रति चक्र औसत कुल ऊर्जा अधिकतम गतिज ऊर्जा के बराबर होती है, प्रति चक्र औसत गतिज ऊर्जा अधिकतम गतिज ऊर्जा की आधी होती है, तथा वर्ग माध्य मूल वेग अधिकतम वेग का \(\frac{1}{\sqrt{2}}\) गुना होता है।</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>false</single>
   <shuffleanswers>true</shuffleanswers>
@@ -654,16 +638,15 @@
   <answer fraction="-50" format="html"><text><![CDATA[<p>mean velocity over a complete cycle is equal to \(\frac{2}{\pi}\) times of its maximum velocity.</p>]]></text></answer>
   <answer fraction="33.33333" format="html"><text><![CDATA[<p>root mean square velocity is \(\frac{1}{\sqrt{2}}\) times of its maximum velocity.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>lang:hi</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_ii</text></tag>
-    <tag><text>class:class_11</text></tag>
+    <tag><text>section:mcq-ii</text></tag>
+    <tag><text>class:class-11</text></tag>
     <tag><text>chapter:oscillations</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>typology:multiple-correct</text></tag>
     <tag><text>difficulty:medium</text></tag>
-    <tag><text>blooms:apply</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:text</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -686,7 +669,7 @@
 <p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. A से \(3\text{ cm}\) दूर B की ओर जाते समय: \(x = -5 + 3 = -2\text{ cm} < 0\)। B की ओर गति के कारण \(v > 0\) है। चूँकि \(x < 0\), इसलिए \(a = -\omega^2 x > 0\) तथा \(F = -kx > 0\) है। अतः वेग, त्वरण और बल तीनों धनात्मक हैं।<br/>2. C पर O की ओर जाते समय: C (\(x = -3\text{ cm}\)) से O (\(x = 0\)) की ओर गति A से B की दिशा में है, इसलिए वेग धनात्मक है, ऋणात्मक नहीं।<br/>3. B से \(4\text{ cm}\) दूर A की ओर जाते समय: \(x = +5 - 4 = +1\text{ cm} > 0\)। A की ओर गति के कारण \(v < 0\) है। चूँकि \(x > 0\), इसलिए \(a = -\omega^2 x < 0\) तथा \(F = -kx < 0\) है। अतः वेग, त्वरण और बल तीनों ऋणात्मक हैं।<br/>4. बिंदु B पर: \(x = +5\text{ cm} > 0\), इसलिए \(a = -\omega^2 x < 0\) तथा \(F = -kx < 0\) है। अतः त्वरण और बल दोनों ऋणात्मक हैं।</p>
 <p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः सही कथन ये हैं: A से \(3\text{ cm}\) दूर B की ओर जाते समय वेग, त्वरण और बल धनात्मक हैं; B से \(4\text{ cm}\) दूर A की ओर जाते समय वेग, त्वरण और बल ऋणात्मक हैं; तथा बिंदु B पर त्वरण और बल ऋणात्मक हैं।</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>false</single>
   <shuffleanswers>true</shuffleanswers>
@@ -696,16 +679,15 @@
   <answer fraction="33.33333" format="html"><text><![CDATA[<p>The sign of velocity, acceleration and force on the particle when it is \(4\text{ cm}\) away from B going towards A are negative.</p>]]></text></answer>
   <answer fraction="33.33333" format="html"><text><![CDATA[<p>The sign of acceleration and force on the particle when it is at point B is negative.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>lang:hi</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_ii</text></tag>
-    <tag><text>class:class_11</text></tag>
+    <tag><text>section:mcq-ii</text></tag>
+    <tag><text>class:class-11</text></tag>
     <tag><text>chapter:oscillations</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>typology:multiple-correct</text></tag>
     <tag><text>difficulty:medium</text></tag>
-    <tag><text>blooms:analyze</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:diagram</text></tag>
     <tag><text>multiconcept:false</text></tag>

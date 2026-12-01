@@ -5,7 +5,7 @@
   <questiontext format="html"><text><![CDATA[<p>A capacitor of \(4\ \mu\mathrm{F}\) is connected as shown in the circuit (Fig. 2.1). The internal resistance of the battery is \(0.5\ \Omega\). The amount of charge on the capacitor plates will be</p><p><img src="@@PLUGINFILE@@/img-0.jpeg" alt="Circuit with 4 microfarad capacitor, 10 ohm resistor, 2.5 V battery, and 2 ohm resistor in parallel" /></p>]]></text></questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Capacitance of the capacitor, \(C = 4\ \mu\mathrm{F}\).<br/>Emf of the battery, \(E = 2.5\ \mathrm{V}\).<br/>Internal resistance of the battery, \(r = 0.5\ \Omega\).<br/>Resistance in series with the capacitor in the top branch, \(R_{1} = 10\ \Omega\).<br/>External resistance in the bottom parallel branch, \(R_{2} = 2\ \Omega\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The circuit is assumed to be in DC steady state, meaning the capacitor is fully charged and acts as an open circuit, so zero current flows through the capacitor branch.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Steady-state current in a closed loop with internal resistance: \(I = \frac{E}{R_{2} + r}\).<br/>2. Terminal potential difference across the battery and parallel branch: \(V = I R_{2}\).<br/>3. Charge stored on a capacitor: \(Q = C V\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since no current flows through the \(10\ \Omega\) resistor in steady state, the current \(I\) flows only through the loop containing the \(2.5\ \mathrm{V}\) battery and the \(2\ \Omega\) resistor:<br/>\[I = \frac{2.5\ \mathrm{V}}{2\ \Omega + 0.5\ \Omega} = \frac{2.5}{2.5} = 1\ \mathrm{A}\]<br/>The potential difference across the \(2\ \Omega\) resistor (and hence across the parallel capacitor branch) is:<br/>\[V = I R_{2} = 1\ \mathrm{A} \times 2\ \Omega = 2\ \mathrm{V}\]<br/>Because there is no current through the \(10\ \Omega\) resistor, there is no potential drop across it, so the entire \(2\ \mathrm{V}\) appears across the \(4\ \mu\mathrm{F}\) capacitor.<br/>The charge on the capacitor plates is:<br/>\[Q = C V = 4\ \mu\mathrm{F} \times 2\ \mathrm{V} = 8\ \mu\mathrm{C}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The terminal voltage \(2\ \mathrm{V}\) is less than the emf \(2.5\ \mathrm{V}\), which is physically consistent with a potential drop \(I r = 0.5\ \mathrm{V}\) across the internal resistance. The units \(\mu\mathrm{F} \cdot \mathrm{V} = \mu\mathrm{C}\) are consistent.<br/>Final Answer: \(8\ \mu\mathrm{C}\).</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -15,15 +15,14 @@
   <answer fraction="0" format="html"><text><![CDATA[<p>\(16\ \mu\mathrm{C}\)</p>]]></text></answer>
   <answer fraction="100" format="html"><text><![CDATA[<p>\(8\ \mu\mathrm{C}\)</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_i</text></tag>
+    <tag><text>section:mcq-i</text></tag>
     <tag><text>class:12</text></tag>
-    <tag><text>chapter:electrostatic_potential_and_capacitance</text></tag>
-    <tag><text>typology:single_choice</text></tag>
+    <tag><text>chapter:electrostatic-potential-and-capacitance</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:medium</text></tag>
-    <tag><text>blooms:apply</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:circuit</text></tag>
     <tag><text>multiconcept:true</text></tag>
@@ -34,7 +33,7 @@
   <questiontext format="html"><text><![CDATA[<p>A positively charged particle is released from rest in a uniform electric field. The electric potential energy of the charge</p>]]></text></questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A charge \(q\) placed in an electric field \(\mathbf{E}\) experiences an electrostatic force \(\mathbf{F} = q\mathbf{E}\). Also, the electric field always points in the direction of decreasing electrostatic potential.</p><p><strong>Step 2: Evaluation</strong><br/>For a positively charged particle (\(q &gt; 0\)), the force \(\mathbf{F} = q\mathbf{E}\) acts in the same direction as the electric field \(\mathbf{E}\). Since the particle is released from rest, it accelerates and moves along the direction of the electric field.</p><p><strong>Step 3: Application</strong><br/>As the positive charge moves along the electric field, the electric field does positive work on the charge, converting electric potential energy into kinetic energy. Equivalently, since the potential \(V\) decreases along the electric field and \(U = qV\) with \(q &gt; 0\), the electric potential energy \(U\) decreases.</p><p><strong>Step 4: Final Conclusion</strong><br/>The electric potential energy of the charge decreases because the charge moves along the electric field.</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -44,15 +43,14 @@
   <answer fraction="100" format="html"><text><![CDATA[<p>decreases because the charge moves along the electric field.</p>]]></text></answer>
   <answer fraction="0" format="html"><text><![CDATA[<p>decreases because the charge moves opposite to the electric field.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_i</text></tag>
+    <tag><text>section:mcq-i</text></tag>
     <tag><text>class:12</text></tag>
-    <tag><text>chapter:electrostatic_potential_and_capacitance</text></tag>
-    <tag><text>typology:single_choice</text></tag>
+    <tag><text>chapter:electrostatic-potential-and-capacitance</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:easy</text></tag>
-    <tag><text>blooms:understand</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:text</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -63,7 +61,7 @@
   <questiontext format="html"><text><![CDATA[<p>Figure 2.2 shows some equipotential lines distributed in space. A charged object is moved from point A to point B.</p><p><img src="@@PLUGINFILE@@/img-1.jpeg" alt="Three diagrams showing equipotential lines from 10V to 50V with points A at 20V and B at 40V" /></p>]]></text></questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Three different spatial distributions of equipotential lines are shown, with potentials marked at \(10\ \mathrm{V}\), \(20\ \mathrm{V}\), \(30\ \mathrm{V}\), \(40\ \mathrm{V}\), and \(50\ \mathrm{V}\). In every distribution, point A lies on the \(20\ \mathrm{V}\) equipotential line and point B lies on the \(40\ \mathrm{V}\) equipotential line.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(q\) be the charge of the object moved from point A to point B. The electrostatic field is conservative.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The work done in moving a charge \(q\) from potential \(V_{A}\) to potential \(V_{B}\) in an electrostatic field is:<br/>\[W_{AB} = q (V_{B} - V_{A})\]<br/>Because the electrostatic force is conservative, the work done depends only on the initial and final potentials and is independent of the path or the spacing of intermediate equipotential lines.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For all three equipotential distributions:<br/>\[V_{A} = 20\ \mathrm{V}, \quad V_{B} = 40\ \mathrm{V}\]<br/>Therefore, the potential difference is:<br/>\[\Delta V = V_{B} - V_{A} = 40\ \mathrm{V} - 20\ \mathrm{V} = 20\ \mathrm{V}\]<br/>Hence, the work done in each case is \(W_{AB} = 20q\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since both the charge \(q\) and the potential difference \(\Delta V = 20\ \mathrm{V}\) are identical in all three cases, the work done is identical in all three distributions.<br/>Final Answer: The work done is the same in all three cases.</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>false</shuffleanswers>
@@ -73,15 +71,14 @@
   <answer fraction="100" format="html"><text><![CDATA[<p>The work done is the same in Fig. (i), Fig. (ii) and Fig. (iii).</p>]]></text></answer>
   <answer fraction="0" format="html"><text><![CDATA[<p>The work done in Fig. (iii) is greater than Fig. (ii) but equal to that in Fig. (i).</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_i</text></tag>
+    <tag><text>section:mcq-i</text></tag>
     <tag><text>class:12</text></tag>
-    <tag><text>chapter:electrostatic_potential_and_capacitance</text></tag>
-    <tag><text>typology:single_choice</text></tag>
+    <tag><text>chapter:electrostatic-potential-and-capacitance</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:easy</text></tag>
-    <tag><text>blooms:understand</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:diagram</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -92,7 +89,7 @@
   <questiontext format="html"><text><![CDATA[<p>The electrostatic potential on the surface of a charged conducting sphere is \(100\ \mathrm{V}\). Two statements are made in this regard:</p><p>\(S_{1}\): At any point inside the sphere, electric intensity is zero.</p><p>\(S_{2}\): At any point inside the sphere, the electrostatic potential is \(100\ \mathrm{V}\).</p><p>Which of the following is a correct statement?</p>]]></text></questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>In electrostatic equilibrium, the electric field inside the volume of a conductor is zero everywhere. Furthermore, electric field is related to electrostatic potential by \(E = -\frac{dV}{dr}\).</p><p><strong>Step 2: Evaluation</strong><br/>Since the electric intensity inside the charged conducting sphere is zero everywhere (\(E = 0\)), the first statement \(S_{1}\) is true. Because \(E = -\frac{dV}{dr} = 0\), the electrostatic potential \(V\) must remain constant throughout the interior of the sphere.</p><p><strong>Step 3: Application</strong><br/>Since the potential is continuous across the surface of the sphere and equals \(100\ \mathrm{V}\) on the surface, the constant potential at every point inside the sphere is also \(100\ \mathrm{V}\). Therefore, the second statement \(S_{2}\) is also true, and it is a direct consequence of the electric intensity being zero inside the sphere.</p><p><strong>Step 4: Final Conclusion</strong><br/>\(S_{1}\) is true, \(S_{2}\) is also true, and \(S_{1}\) is the cause of \(S_{2}\).</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -102,15 +99,14 @@
   <answer fraction="100" format="html"><text><![CDATA[<p>\(S_{1}\) is true, \(S_{2}\) is also true and \(S_{1}\) is the cause of \(S_{2}\).</p>]]></text></answer>
   <answer fraction="0" format="html"><text><![CDATA[<p>\(S_{1}\) is true, \(S_{2}\) is also true but the statements are independent.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_i</text></tag>
+    <tag><text>section:mcq-i</text></tag>
     <tag><text>class:12</text></tag>
-    <tag><text>chapter:electrostatic_potential_and_capacitance</text></tag>
-    <tag><text>typology:single_choice</text></tag>
+    <tag><text>chapter:electrostatic-potential-and-capacitance</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:easy</text></tag>
-    <tag><text>blooms:understand</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:text</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -121,7 +117,7 @@
   <questiontext format="html"><text><![CDATA[<p>Equipotentials at a great distance from a collection of charges whose total sum is not zero are approximately</p>]]></text></questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>At distances \(r\) much larger than the spatial extent of a localized charge distribution, the monopole term dominates the multipole expansion of the electrostatic potential if the net charge \(Q = \sum q_{i} \neq 0\).</p><p><strong>Step 2: Evaluation</strong><br/>Viewed from a great distance, the entire collection of charges acts approximately as a single point charge \(Q\) located at the origin. The potential at distance \(r\) is given by \(V(r) \approx \frac{1}{4\pi\varepsilon_{0}}\frac{Q}{r}\).</p><p><strong>Step 3: Application</strong><br/>An equipotential surface satisfies \(V = \text{constant}\), which corresponds to \(r = \text{constant}\). The locus of points at a constant distance \(r\) from a point is a sphere.</p><p><strong>Step 4: Final Conclusion</strong><br/>Equipotentials at a great distance from a collection of charges with non-zero total charge are approximately spheres.</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -131,15 +127,14 @@
   <answer fraction="0" format="html"><text><![CDATA[<p>paraboloids</p>]]></text></answer>
   <answer fraction="0" format="html"><text><![CDATA[<p>ellipsoids.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_i</text></tag>
+    <tag><text>section:mcq-i</text></tag>
     <tag><text>class:12</text></tag>
-    <tag><text>chapter:electrostatic_potential_and_capacitance</text></tag>
-    <tag><text>typology:single_choice</text></tag>
+    <tag><text>chapter:electrostatic-potential-and-capacitance</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:easy</text></tag>
-    <tag><text>blooms:understand</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:text</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -150,7 +145,7 @@
   <questiontext format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-2.jpeg" alt="Parallel plate capacitor with two dielectric blocks of thickness d1 and d2 and dielectric constants k1 and k2 in series" /></p><p>A parallel plate capacitor is made of two dielectric blocks in series. One of the blocks has thickness \(d_{1}\) and dielectric constant \(k_{1}\) and the other has thickness \(d_{2}\) and dielectric constant \(k_{2}\) as shown in Fig. 2.3. This arrangement can be thought as a dielectric slab of thickness \(d (= d_{1} + d_{2})\) and effective dielectric constant \(k\). The \(k\) is</p>]]></text></questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A parallel plate capacitor of plate area \(A\) is filled with two dielectric slabs in series: the first has thickness \(d_{1}\) and dielectric constant \(k_{1}\), and the second has thickness \(d_{2}\) and dielectric constant \(k_{2}\). The total plate separation is \(d = d_{1} + d_{2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Fringing effects at the edges are neglected, so the electric field is uniform within each dielectric slab and perpendicular to the plates.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Capacitance of a parallel plate capacitor filled with a dielectric of constant \(k\), area \(A\), and thickness \(d\): \(C = \frac{k \varepsilon_{0} A}{d}\).<br/>2. Equivalent capacitance of two capacitors \(C_{1}\) and \(C_{2}\) in series: \(\frac{1}{C_{\text{eq}}} = \frac{1}{C_{1}} + \frac{1}{C_{2}}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The individual capacitances of the two dielectric blocks are:<br/>\[C_{1} = \frac{k_{1} \varepsilon_{0} A}{d_{1}}, \quad C_{2} = \frac{k_{2} \varepsilon_{0} A}{d_{2}}\]<br/>Since they are in series, the equivalent capacitance \(C_{\text{eq}} = \frac{k \varepsilon_{0} A}{d_{1} + d_{2}}\) satisfies:<br/>\[\frac{d_{1} + d_{2}}{k \varepsilon_{0} A} = \frac{d_{1}}{k_{1} \varepsilon_{0} A} + \frac{d_{2}}{k_{2} \varepsilon_{0} A}\]<br/>Cancelling \(\frac{1}{\varepsilon_{0} A}\) from both sides:<br/>\[\frac{d_{1} + d_{2}}{k} = \frac{d_{1}}{k_{1}} + \frac{d_{2}}{k_{2}} = \frac{k_{2} d_{1} + k_{1} d_{2}}{k_{1} k_{2}}\]<br/>Solving for \(k\) gives:<br/>\[k = \frac{k_{1} k_{2} (d_{1} + d_{2})}{k_{1} d_{2} + k_{2} d_{1}}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The expression is dimensionless, and for equal thicknesses \(d_{1} = d_{2}\) it reduces to the harmonic mean \(\frac{2 k_{1} k_{2}}{k_{1} + k_{2}}\). (Note: In the printed source text, the denominator is written with swapped subscripts as \(k_{1} d_{1} + k_{2} d_{2}\); the matching series-combination form is \(\frac{k_{1} k_{2} (d_{1} + d_{2})}{(k_{1} d_{1} + k_{2} d_{2})}\).)<br/>Final Answer: \(\frac{k_{1} k_{2} (d_{1} + d_{2})}{(k_{1} d_{1} + k_{2} d_{2})}\).</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -160,15 +155,14 @@
   <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{k_{1}k_{2}(d_{1} + d_{2})}{(k_{1}d_{1} + k_{2}d_{2})}\)</p>]]></text></answer>
   <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{2k_{1}k_{2}}{k_{1} + k_{2}}\)</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_i</text></tag>
+    <tag><text>section:mcq-i</text></tag>
     <tag><text>class:12</text></tag>
-    <tag><text>chapter:electrostatic_potential_and_capacitance</text></tag>
-    <tag><text>typology:single_choice</text></tag>
+    <tag><text>chapter:electrostatic-potential-and-capacitance</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:medium</text></tag>
-    <tag><text>blooms:apply</text></tag>
     <tag><text>calculation:moderate</text></tag>
     <tag><text>media:diagram</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -179,7 +173,7 @@
   <questiontext format="html"><text><![CDATA[<p>Consider a uniform electric field in the \(\hat{\mathbf{z}}\) direction. The potential is a constant</p>]]></text></questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>The electrostatic potential \(V\) and electric field \(\mathbf{E}\) are related by \(dV = -\mathbf{E} \cdot d\mathbf{r}\).</p><p><strong>Step 2: Evaluation</strong><br/>For a uniform electric field \(\mathbf{E} = E_{0}\hat{\mathbf{z}}\), we have:<br/>\[dV = -(E_{0}\hat{\mathbf{z}}) \cdot (dx\,\hat{\mathbf{x}} + dy\,\hat{\mathbf{y}} + dz\,\hat{\mathbf{z}}) = -E_{0}\,dz\]<br/>Integrating gives \(V(x, y, z) = -E_{0} z + C\), where \(C\) is a constant.</p><p><strong>Step 3: Application</strong><br/>Since \(V\) depends only on \(z\) and is independent of \(x\) and \(y\), the potential is constant for any \(x\) for a given \(z\), for any \(y\) for a given \(z\), and throughout the entire \(x\text{-}y\) plane for a given \(z\). It is not constant in all space because \(V\) varies linearly with \(z\).</p><p><strong>Step 4: Final Conclusion</strong><br/>The potential is a constant for any \(x\) for a given \(z\), for any \(y\) for a given \(z\), and on the \(x\text{-}y\) plane for a given \(z\).</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>false</single>
   <shuffleanswers>true</shuffleanswers>
@@ -189,15 +183,14 @@
   <answer fraction="33.33333" format="html"><text><![CDATA[<p>for any \(y\) for a given \(z\).</p>]]></text></answer>
   <answer fraction="33.33333" format="html"><text><![CDATA[<p>on the \(x - y\) plane for a given \(z\).</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_ii</text></tag>
+    <tag><text>section:mcq-ii</text></tag>
     <tag><text>class:12</text></tag>
-    <tag><text>chapter:electrostatic_potential_and_capacitance</text></tag>
-    <tag><text>typology:multiple_response</text></tag>
+    <tag><text>chapter:electrostatic-potential-and-capacitance</text></tag>
+    <tag><text>typology:multiple-correct</text></tag>
     <tag><text>difficulty:easy</text></tag>
-    <tag><text>blooms:understand</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:text</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -208,7 +201,7 @@
   <questiontext format="html"><text><![CDATA[<p>Equipotential surfaces</p>]]></text></questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>The magnitude of the electric field is related to the spacing between equipotential surfaces by \(E = -\frac{dV}{dr}\). For a fixed potential difference \(\Delta V\) between successive surfaces, the perpendicular spacing \(\Delta r\) is inversely proportional to the electric field strength: \(\Delta r \propto \frac{1}{E}\).</p><p><strong>Step 2: Evaluation</strong><br/>Because \(\Delta r \propto \frac{1}{E}\), equipotential surfaces are closer together in regions of strong electric fields than in regions of weak electric fields. They are equally spaced only when the electric field is uniform, not always.</p><p><strong>Step 3: Application</strong><br/>On a charged conductor, the surface charge density \(\sigma\) is largest at sharp edges (small radius of curvature), and the electric field just outside the conductor is \(E = \frac{\sigma}{\varepsilon_{0}}\). Therefore, \(E\) is large near sharp edges and near regions of large charge densities, making the equipotential surfaces more crowded in these regions.</p><p><strong>Step 4: Final Conclusion</strong><br/>Equipotential surfaces are closer in regions of large electric fields compared to regions of lower electric fields, more crowded near sharp edges of a conductor, and more crowded near regions of large charge densities.</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>false</single>
   <shuffleanswers>true</shuffleanswers>
@@ -218,15 +211,14 @@
   <answer fraction="33.33333" format="html"><text><![CDATA[<p>will be more crowded near regions of large charge densities.</p>]]></text></answer>
   <answer fraction="-50" format="html"><text><![CDATA[<p>will always be equally spaced.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_ii</text></tag>
+    <tag><text>section:mcq-ii</text></tag>
     <tag><text>class:12</text></tag>
-    <tag><text>chapter:electrostatic_potential_and_capacitance</text></tag>
-    <tag><text>typology:multiple_response</text></tag>
+    <tag><text>chapter:electrostatic-potential-and-capacitance</text></tag>
+    <tag><text>typology:multiple-correct</text></tag>
     <tag><text>difficulty:easy</text></tag>
-    <tag><text>blooms:understand</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:text</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -237,7 +229,7 @@
   <questiontext format="html"><text><![CDATA[<p>The work done to move a charge along an equipotential from A to B</p>]]></text></questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>The work done in moving a unit positive charge from point A to point B in an electrostatic field is defined by the line integral \(W_{AB} = -\int_{A}^{B} \mathbf{E} \cdot d\mathbf{l} = V_{B} - V_{A}\) (and for any charge \(q\), \(W_{AB} = q(V_{B} - V_{A})\)).</p><p><strong>Step 2: Evaluation</strong><br/>Along an equipotential surface, the electric potential is constant everywhere, so \(V_{A} = V_{B}\) and \(V_{B} - V_{A} = 0\). Equivalently, the electric field \(\mathbf{E}\) is always perpendicular to the equipotential surface, so \(\mathbf{E} \cdot d\mathbf{l} = 0\) at every point along the path.</p><p><strong>Step 3: Application</strong><br/>Thus, the work done must be defined as \(-\int_{A}^{B} \mathbf{E} \cdot d\mathbf{l}\) (per unit charge) and evaluates to zero along an equipotential surface.</p><p><strong>Step 4: Final Conclusion</strong><br/>The work done to move a charge along an equipotential from A to B must be defined as \(-\int_{A}^{B} \mathbf{E} \cdot d\mathbf{l}\) and is zero.</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>false</single>
   <shuffleanswers>true</shuffleanswers>
@@ -247,15 +239,14 @@
   <answer fraction="50" format="html"><text><![CDATA[<p>is zero.</p>]]></text></answer>
   <answer fraction="-50" format="html"><text><![CDATA[<p>can have a non-zero value.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_ii</text></tag>
+    <tag><text>section:mcq-ii</text></tag>
     <tag><text>class:12</text></tag>
-    <tag><text>chapter:electrostatic_potential_and_capacitance</text></tag>
-    <tag><text>typology:multiple_response</text></tag>
+    <tag><text>chapter:electrostatic-potential-and-capacitance</text></tag>
+    <tag><text>typology:multiple-correct</text></tag>
     <tag><text>difficulty:medium</text></tag>
-    <tag><text>blooms:understand</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:text</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -266,7 +257,7 @@
   <questiontext format="html"><text><![CDATA[<p>In a region of constant potential</p>]]></text></questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>The electric field is the negative gradient of the electrostatic potential: \(\mathbf{E} = -\nabla V\). According to Gauss's law, the net electric flux through any closed surface equals \(\frac{q_{\text{in}}}{\varepsilon_{0}}\).</p><p><strong>Step 2: Evaluation</strong><br/>If the potential \(V\) is constant throughout a region, all spatial derivatives of \(V\) vanish, so the electric field \(\mathbf{E} = 0\) everywhere in that region.</p><p><strong>Step 3: Application</strong><br/>Because \(\mathbf{E} = 0\) everywhere inside the region, the electric flux through any closed Gaussian surface drawn within the region is zero. By Gauss's law, this implies there can be no net charge inside the region. Furthermore, if the region is enclosed by a conductor (electrostatic shielding), placing a charge outside induces surface charges that keep the interior field zero, so the electric field inside does not necessarily change.</p><p><strong>Step 4: Final Conclusion</strong><br/>In a region of constant potential, the electric field is zero and there can be no charge inside the region.</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>false</single>
   <shuffleanswers>true</shuffleanswers>
@@ -276,15 +267,14 @@
   <answer fraction="50" format="html"><text><![CDATA[<p>there can be no charge inside the region.</p>]]></text></answer>
   <answer fraction="-50" format="html"><text><![CDATA[<p>the electric field shall necessarily change if a charge is placed outside the region.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_ii</text></tag>
+    <tag><text>section:mcq-ii</text></tag>
     <tag><text>class:12</text></tag>
-    <tag><text>chapter:electrostatic_potential_and_capacitance</text></tag>
-    <tag><text>typology:multiple_response</text></tag>
+    <tag><text>chapter:electrostatic-potential-and-capacitance</text></tag>
+    <tag><text>typology:multiple-correct</text></tag>
     <tag><text>difficulty:medium</text></tag>
-    <tag><text>blooms:analyze</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:text</text></tag>
     <tag><text>multiconcept:true</text></tag>
@@ -295,7 +285,7 @@
   <questiontext format="html"><text><![CDATA[<p>In the circuit shown in Fig. 2.4, initially key \(K_{1}\) is closed and key \(K_{2}\) is open. Then \(K_{1}\) is opened and \(K_{2}\) is closed (order is important). [Take \(Q_{1}'\) and \(Q_{2}'\) as charges on \(C_{1}\) and \(C_{2}\) and \(V_{1}\) and \(V_{2}\) as voltage respectively.]</p><p><img src="@@PLUGINFILE@@/img-3.jpeg" alt="Circuit with battery E, key K1, capacitor C1, key K2, and capacitor C2" /></p><p>Then</p>]]></text></questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Capacitors \(C_{1}\) and \(C_{2}\) are connected in a circuit with a battery of emf \(E\) and keys \(K_{1}\) and \(K_{2}\). Initially \(K_{1}\) is closed and \(K_{2}\) is open. Later \(K_{1}\) is opened and \(K_{2}\) is closed. After redistribution, the charges on \(C_{1}\) and \(C_{2}\) are \(Q_{1}'\) and \(Q_{2}'\) and their voltages are \(V_{1}\) and \(V_{2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both capacitors are initially uncharged, and the battery and connecting wires have negligible resistance.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Charge on a capacitor: \(Q = C V\).<br/>2. Conservation of electric charge on an isolated system of plates.<br/>3. Parallel capacitors in electrostatic equilibrium have equal potential differences.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>When \(K_{1}\) is closed and \(K_{2}\) is open, capacitor \(C_{1}\) is charged to the battery emf \(E\), acquiring an initial charge:<br/>\[Q = C_{1} E\]<br/>When \(K_{1}\) is opened, the battery is disconnected, and when \(K_{2}\) is closed, \(C_{1}\) and \(C_{2}\) are connected in parallel. Charge redistributes until both capacitors reach a common potential difference:<br/>\[V_{1} = V_{2}\]<br/>By conservation of charge on the isolated plates:<br/>\[Q_{1}' + Q_{2}' = Q\]<br/>Substituting \(Q_{1}' = C_{1} V_{1}\), \(Q_{2}' = C_{2} V_{2}\), and \(Q = C_{1} E\) gives:<br/>\[C_{1} V_{1} + C_{2} V_{2} = C_{1} E\]<br/>Note that \(Q_{1}' = Q_{2}'\) holds only in the special case \(C_{1} = C_{2}\), not in general.</p><p><strong>Step 5: Check and Final Answer</strong><br/>The equations \(V_{1} = V_{2}\), \(Q_{1}' + Q_{2}' = Q\), and \(C_{1} V_{1} + C_{2} V_{2} = C_{1} E\) all follow directly from parallel connection and charge conservation.<br/>Final Answer: Charge on \(C_{1}\) gets redistributed such that \(V_{1} = V_{2}\), \(C_{1}V_{1} + C_{2}V_{2} = C_{1}E\), and \(Q_{1}' + Q_{2}' = Q\).</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>false</single>
   <shuffleanswers>true</shuffleanswers>
@@ -305,15 +295,14 @@
   <answer fraction="33.33333" format="html"><text><![CDATA[<p>charge on \(C_{1}\) gets redistributed such that \(C_{1}V_{1} + C_{2}V_{2} = C_{1}E\)</p>]]></text></answer>
   <answer fraction="33.33333" format="html"><text><![CDATA[<p>charge on \(C_{1}\) gets redistributed such that \(Q_{1}' + Q_{2}' = Q\)</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_ii</text></tag>
+    <tag><text>section:mcq-ii</text></tag>
     <tag><text>class:12</text></tag>
-    <tag><text>chapter:electrostatic_potential_and_capacitance</text></tag>
-    <tag><text>typology:multiple_response</text></tag>
+    <tag><text>chapter:electrostatic-potential-and-capacitance</text></tag>
+    <tag><text>typology:multiple-correct</text></tag>
     <tag><text>difficulty:medium</text></tag>
-    <tag><text>blooms:apply</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:circuit</text></tag>
     <tag><text>multiconcept:true</text></tag>
@@ -324,7 +313,7 @@
   <questiontext format="html"><text><![CDATA[<p>If a conductor has a potential \(V \neq 0\) and there are no charges anywhere else outside, then</p>]]></text></questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>In electrostatic equilibrium, the electric field inside the conducting material (the body of the conductor) is zero. By Gauss's law, the net charge enclosed within any region where \(\mathbf{E} = 0\) is zero.</p><p><strong>Step 2: Evaluation</strong><br/>Since the conductor has a non-zero potential \(V \neq 0\) (with reference potential zero at infinity) and there are no charges anywhere outside, the conductor itself must possess charges—either on its outer surface or inside a cavity within itself.</p><p><strong>Step 3: Application</strong><br/>Because \(\mathbf{E} = 0\) throughout the solid conducting material, there cannot be any net charge in the body of the conductor. Any excess charge on an isolated conductor resides on its surface (or on the inner surface if a charge is placed inside a cavity).</p><p><strong>Step 4: Final Conclusion</strong><br/>There must be charges on the surface or inside itself, and there cannot be any charge in the body of the conductor.</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>false</single>
   <shuffleanswers>true</shuffleanswers>
@@ -334,15 +323,14 @@
   <answer fraction="-50" format="html"><text><![CDATA[<p>there must be charges only on the surface.</p>]]></text></answer>
   <answer fraction="-50" format="html"><text><![CDATA[<p>there must be charges inside the surface.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_ii</text></tag>
+    <tag><text>section:mcq-ii</text></tag>
     <tag><text>class:12</text></tag>
-    <tag><text>chapter:electrostatic_potential_and_capacitance</text></tag>
-    <tag><text>typology:multiple_response</text></tag>
+    <tag><text>chapter:electrostatic-potential-and-capacitance</text></tag>
+    <tag><text>typology:multiple-correct</text></tag>
     <tag><text>difficulty:medium</text></tag>
-    <tag><text>blooms:analyze</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:text</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -353,7 +341,7 @@
   <questiontext format="html"><text><![CDATA[<p>A parallel plate capacitor is connected to a battery as shown in Fig. 2.5. Consider two situations:</p><p><img src="@@PLUGINFILE@@/img-4.jpeg" alt="Parallel plate capacitor C connected to battery E through key K" /></p><p>A: Key K is kept closed and plates of capacitors are moved apart using insulating handle.</p><p>B: Key K is opened and plates of capacitors are moved apart using insulating handle.</p><p>Choose the correct option(s).</p>]]></text></questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A parallel plate capacitor of capacitance \(C\) is connected to a battery of emf \(E\) via a key \(K\). In situation A, key \(K\) remains closed while the plate separation \(d\) is increased. In situation B, key \(K\) is opened before the plate separation \(d\) is increased.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>An insulating handle is used so no charge leaks through the handle. Edge effects are neglected.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Capacitance of a parallel plate capacitor: \(C = \frac{\varepsilon_{0} A}{d}\).<br/>2. Charge-voltage relation: \(Q = C V\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>When the plates are moved apart, \(d\) increases, so the capacitance \(C = \frac{\varepsilon_{0} A}{d}\) decreases in both situations.<br/>In situation A (key \(K\) closed), the capacitor stays connected to the battery, so the potential difference \(V = E\) remains constant. Since \(Q = C V\) and \(C\) decreases, the charge \(Q\) changes (decreases).<br/>In situation B (key \(K\) opened), the capacitor is isolated from the battery, so the charge \(Q\) on the plates remains constant. Since \(V = \frac{Q}{C}\) and \(C\) decreases, the potential difference \(V\) changes (increases).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both conclusions follow directly from \(Q = C V\) under constant-\(V\) (battery connected) and constant-\(Q\) (battery disconnected) constraints.<br/>Final Answer: In A: \(V\) remains same and hence \(Q\) changes; in B: \(Q\) remains same and hence \(V\) changes.</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>false</single>
   <shuffleanswers>true</shuffleanswers>
@@ -363,15 +351,14 @@
   <answer fraction="50" format="html"><text><![CDATA[<p>In A: \(V\) remains same and hence \(Q\) changes.</p>]]></text></answer>
   <answer fraction="50" format="html"><text><![CDATA[<p>In B: \(Q\) remains same and hence \(V\) changes.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_ii</text></tag>
+    <tag><text>section:mcq-ii</text></tag>
     <tag><text>class:12</text></tag>
-    <tag><text>chapter:electrostatic_potential_and_capacitance</text></tag>
-    <tag><text>typology:multiple_response</text></tag>
+    <tag><text>chapter:electrostatic-potential-and-capacitance</text></tag>
+    <tag><text>typology:multiple-correct</text></tag>
     <tag><text>difficulty:medium</text></tag>
-    <tag><text>blooms:apply</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:circuit</text></tag>
     <tag><text>multiconcept:true</text></tag>

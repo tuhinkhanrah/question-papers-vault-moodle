@@ -285,5 +285,73 @@
       "attempt_count": 1
     }
   ],
-  "final_sha256": "604314a23f26f29c93fa47e0a96fd5d29f358d39a2808286bad4aecb6bc201fd"
+  "final_sha256": "c15074712d7d437a5f601f5133c044172404e914b38130a348e2466ea62559f0",
+  "grading_migrations": [
+    {
+      "kind": "neet-previous-paper-retry-and-wrong-fraction",
+      "audit": "../neet-grading-migration-20261130.json",
+      "before_sha256": "604314a23f26f29c93fa47e0a96fd5d29f358d39a2808286bad4aecb6bc201fd",
+      "after_sha256": "51c00d77fca235fdc6600ccf778afd00234ab9b21da6ba725531ea0d9ee77ef8"
+    }
+  ],
+  "content_migrations": [
+    {
+      "kind": "remove-blooms-tags",
+      "audit": "../../../blooms-tag-removal-20261130.json",
+      "before_sha256": "51c00d77fca235fdc6600ccf778afd00234ab9b21da6ba725531ea0d9ee77ef8",
+      "after_sha256": "a714816233ca997a39fc55316b6a35fd52cca66ab1a7628793c504f6cc1f441d",
+      "changed_batches": [
+        "pages_1_1.xml",
+        "pages_2_2.xml",
+        "pages_3_3.xml",
+        "pages_4_4.xml",
+        "pages_5_5.xml",
+        "pages_6_6.xml",
+        "pages_7_7.xml",
+        "pages_8_8.xml",
+        "pages_9_9.xml",
+        "pages_10_10.xml",
+        "pages_11_11.xml",
+        "pages_12_12.xml",
+        "pages_13_13.xml",
+        "pages_14_14.xml",
+        "pages_15_15.xml",
+        "pages_16_16.xml",
+        "pages_17_17.xml",
+        "pages_18_18.xml",
+        "pages_19_19.xml",
+        "pages_20_20.xml",
+        "pages_21_21.xml"
+      ]
+    },
+    {
+      "kind": "normalize-tags-and-legacy-typology",
+      "audit": "../../../tag-normalization-20261130.json",
+      "before_sha256": "a714816233ca997a39fc55316b6a35fd52cca66ab1a7628793c504f6cc1f441d",
+      "after_sha256": "c15074712d7d437a5f601f5133c044172404e914b38130a348e2466ea62559f0",
+      "changed_batches": [
+        "pages_1_1.xml",
+        "pages_2_2.xml",
+        "pages_3_3.xml",
+        "pages_4_4.xml",
+        "pages_5_5.xml",
+        "pages_6_6.xml",
+        "pages_7_7.xml",
+        "pages_8_8.xml",
+        "pages_9_9.xml",
+        "pages_10_10.xml",
+        "pages_11_11.xml",
+        "pages_12_12.xml",
+        "pages_13_13.xml",
+        "pages_14_14.xml",
+        "pages_15_15.xml",
+        "pages_16_16.xml",
+        "pages_17_17.xml",
+        "pages_18_18.xml",
+        "pages_19_19.xml",
+        "pages_20_20.xml",
+        "pages_21_21.xml"
+      ]
+    }
+  ]
 }

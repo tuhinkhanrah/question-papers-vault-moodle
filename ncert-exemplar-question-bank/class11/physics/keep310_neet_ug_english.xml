@@ -4,7 +4,7 @@
   <questiontext format="html"><text><![CDATA[<p>A tall cylinder is filled with viscous oil. A round pebble is dropped from the top with zero initial velocity. From the plot shown in Fig. 10.1, indicate the one that represents the velocity (\(v\)) of the pebble as a function of time (\(t\)).</p>]]></text></questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A round pebble is dropped from rest (\(v = 0\) at \(t = 0\)) into a tall cylinder filled with viscous oil.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Take the downward direction as positive. The pebble is treated as a sphere of radius \(r\) and mass \(m\) moving through a homogeneous viscous fluid of viscosity \(\eta\), experiencing gravity, buoyancy, and viscous drag.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>According to Newton's second law and Stokes' law, the net downward force is:<br/>\[m \frac{dv}{dt} = mg_{\text{eff}} - 6\pi\eta r v\]<br/>where \(g_{\text{eff}} = g\left(1 - \frac{\rho_{\text{oil}}}{\rho_{\text{pebble}}}\right)\) accounts for gravity and buoyancy.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>At \(t = 0\), \(v = 0\), so the viscous drag is zero and the initial acceleration \(\frac{dv}{dt} = g_{\text{eff}}\) is maximum. As the pebble speeds up, the upward viscous drag \(6\pi\eta r v\) increases, which continuously reduces the net downward force and hence the acceleration (the slope of the \(v\text{–}t\) curve decreases with time). Integrating the equation of motion gives:<br/>\[v(t) = v_T \left(1 - e^{-t/\tau}\right)\]<br/>where \(v_T = \frac{mg_{\text{eff}}}{6\pi\eta r}\) is the terminal velocity and \(\tau = \frac{m}{6\pi\eta r}\). Thus, the curve starts from the origin, is concave downwards, and approaches a constant horizontal asymptote \(v = v_T\) smoothly.</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(t = 0\), \(v = 0\); as \(t \to \infty\), \(v \to v_T\) (constant). The velocity-time plot that starts from the origin with a positive slope, curves concave downwards, and smoothly levels off to a constant terminal velocity represents the correct motion.</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -22,15 +22,14 @@
       <file name="img-3.jpeg" encoding="base64">/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAIBAQEBAQIBAQECAgICAgQDAgICAgUEBAMEBgUGBgYFBgYGBwkIBgcJBwYGCAsICQoKCgoKBggLDAsKDAkKCgr/2wBDAQICAgICAgUDAwUKBwYHCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgr/wAARCACdAKADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD9/KKKKAMfxvqdxpfh2+vrRFke2sZZzF5zKx2Rs6j5ATglcH2zjNeH/wDBLb9sfxH+33+xJ4D/AGtPFnw/tPDWp+MtPnuNQ0mxu5JYbd4p2hAQyAMQyru9umT1r3Hx6APBurOBhv7MuPmHX/VPXxd/wbbW8UP/AARi+CZjXGdGu25OeTezE0AfdFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAVFdXSWi+bLIioAdzOcAehJPQf4ipc+1fmr/wc8/GT9qnwP8AsEX3gD9nTwtqNjoetxSXfxR+IlrKijQNAt57eOSGMb1kNzcTXMHl7ePLhnBKkqwAP0I8VX1ze+Btae5hWJ1sLlTBnLR4hb7xBwc9RjsRXx7/AMG3hz/wRh+CXH/MDuf/AEsmq1/wSK8V/tbS/wDBPhvhP+2l4Vlh8XeBLN9GsfFLXAkTxXpH9nRz2GpA5Lbvs8scMm4kmSBz3xVX/g27H/GmH4JH/qB3X/pZNQB9yUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAHFfE39on4K/BnVtB0P4qfEGx0O78U67DovhuC+LBtS1CVS0dvDgHe5UE4HQAk4wa+QP8Agtv8bPhX8ZP+COX7Ss/wv8b6b4ij8N27eH9dj0+QyGx1O31CzFzZy4HDp5keV/2q9A/4KF/AP42fFT4r/s+/E34R/C218Y2nwy+Jt14l1zRLrxDBpxlR9GvLK2lhuZkdQ8dzcRS+WoG5VYcZrwj/AIKq/s9WHwH/AOCKX7V2tXXh+z0W/wDiJqk3jLxNp2jgKIdRurrTUdFmAAlOLdd0mBuLGgD7Y+ElnNZfsi+GrcEMifDiyVJJDmRwNNXluODmvmz/AINuM/8ADmH4J7h/zBbr/wBLJq+m/hfz+yJ4aYRlAfhzaEIeSv8AxLl4J7mvmb/g27/5Qw/BL/sB3X/pZNQB9yUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABXxj/wAHC7bf+CM/x8JPH/CIRZ/8D7Wvs6vNP2uf2bvhv+2L+zz4n/Zi+L0F/J4c8XWsdprCaXMEm8lZUm4b+EFogv40AJ8LWDfsheGSP+icWf8A6blr5n/4Nu/+UMPwS/7Ad1/6WTV9ZXPh/S/CPwgk8J6HFPDY6Z4ba0s7d+XjhitCiK57ttUc/Svkz/g26z/w5h+CeT/zBLr/ANLJqAPuWiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKjltYpSSwI3Y3lTgsMHgn05qSigDG8eIsfgjVggx/xK7j/wBEvXxn/wAG3f8Ayhi+CX/YDuv/AEsmr7O8f/8AIk6v/wBgu5/9EvXxl/wbd/8AKGH4Jf8AYDuv/SyagD7kooooAKKKKACq97qVpYPHHcSANKTtXvgcsfoByaddX1tZbftMm3fkKT0J9Pqew718yf8ABRn/AIKWeDf2HvBekeFfD3gG+8efF74gXT6Z8KPhLo7g3/iG9Kg+ZJgn7LZxbg0074CKD34oAt/tu/8ABTL4S/sI22h6H4+8M+JvGfjnxjdm38C/Cr4a+HJNW8S68IlZ7meCzVwTDHGrOzsVChcZZsCvIJP+C5Hi6KTym/4IzftqFmGUKfBZipHufP8AlPsa6j/gnL/wTz8bfBTxtrn7bH7afjy28e/tI/EK1it/EniW2tRHYeG7EYcaBosTcRWkRX55Rhp2BdsmvsiGHarI4xlsjbIT/PpQB8If8PxfGf8A0hk/bS/8M0f/AI/R/wAPxfGf/SGT9tL/AMM0f/j9felFAHwX/wAPxfGf/SGT9tL/AMM0f/j9H/D8Xxn/ANIZP20v/DNH/wCP196UUAfBf/D8Xxn/ANIZP20v/DNH/wCP0f8AD8Xxn/0hk/bS/wDDNH/4/X3pRQB8F/8AD8Xxn/0hl/bR/wDDNH/4/Wn8Pv8Ags3488feN9E8ISf8Egv2utEt9WvGhudY174V/Z7bT1GcSSt5xwpx+tfcNQzWayuWVtgY/vNijLj0JoAmooooAyPH/wDyJOr/APYLuf8A0S9fGX/Bt3/yhh+CX/YDuv8A0smr7N8f/wDIk6v/ANgu5/8ARL18Zf8ABt3/AMoYfgl/2A7r/wBLJqAPuSiiigApktxBCrPLMqhMbsnpnpTyQBknA96+X/8AgpB/wUX8DfsI6BoWk6L4GufH/wAV/Hd62mfCr4UaDPjU/E2oHjkYYQWkR2vLduCsajABZgCAM/4KRf8ABSXwP+xD4M0DQfCvg6++IHxZ8f3h0/4UfCXRAft/ia+6bm4zbWsJ2vLcuNqoCBkmuP8A+Cev/BOzxn8JPFmr/twfti+LLPx3+0t49gVPEviOA/8AEu8PWgO+PQtFBBNrYxA7ZXALzuGYnnFQf8E8v+CeXjH4N+L9Q/bf/bS8R23xE/aR8f2Xk+JPEkSk2PhmzJJXRNIBJNrZQZKvKPmmckk4IFfZGkxSx+XKLVRjMQZI9iiMZIwn8IzkD1GDQAsGm6jGX33gJ+Xa5/vdyB/AMZAAJ4PJrRoooAKKKKACiiigAooooAKKKKACiiigDI8f/wDIk6v/ANgu5/8ARL18Zf8ABt3/AMoYfgl/2A7r/wBLJq+zfH//ACJOr/8AYLuf/RL18Zf8G3f/AChh+CX/AGA7r/0smoA+5KKZcSCGBpCjsAORGMnHqK+Yv+Chn/BRTwt+w14O0a1tfDd542+Jnjq+OkfCP4UaDKp1DxRqJXIkIzmKzTcpmnYBIhjJy6igA/4KK/8ABQTwH+xR4V03wxpnhifx18WPHd+dK+EPwl09gb3xJqbjGTwRFZx7laW6k/dRDgndha4f/gnX/wAE7fFvwS8f6/8Atv8A7bvjW28cftLfEGzxreuwndYeE9OLgjQ9HjckwWcOQry4BkPOTnlv/BPH/gnl4r+E/jvWf27/ANuX4gWXjr9orx9amHxDrUcBNh4P0vcSPD+jxknybWIkq045lKkkncS32fa2kM3mTXNsvmOwDqedoGCFz6dDQA3S2TzSBuYtGGRjghU7KGH3h1IPv7VdoAAGAMUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAZHj/wD5EnV/+wXc/wDol6+Lf+DcO4WH/gjD8EEDrvfRLry1b+LF5MSB+Ga+yviVqNrZeCdZWZwGGjXciqx2hgsLk/MeB/TrX5Vf8E0v+Ch3w6/YX/4IOfARYvDl342+InjDTrvTfhd8LtDGdU8V6n9tlXbDH99LeGRgZrjG2MLkZJUEA+1v+ChH/BSPwh+w94AsYrXwrP4y+JXja4On/CX4V6E27U/E9+cBWxn9zaoSDNKRiNAepIB4/wD4J5f8E/PiR8N/F+q/tw/t5+JrTxv+0d43tSNV1O0w9h4P0sncmgaMjbhFbIGxJKvzzNkszckt/wCCff7AnxI8BeOdY/ba/bv8T2Hjv9orx7YmPVby1UHTfBmn8bdA0dGyILdFYLPL9+d+SWOWb6+ttJih8pUu9scJ3GKNgEUgAKoH8KqBwo455oAmt9ItPLMjoN7gbivTA+6o/wBkenT1zzVqONIl2ouBRGqRRrGp4UYHNLkev60ALRRkeooyPUUAFFGR6ijI9RQAUUm9P7w/Ojen94fnQAtFJuU9GH50uR6igAooyPUUZHqKACijI9RTZHCqWDKPdjwKAHUUUUAZXjHQLjxL4c1DQrW5WB76wmthclcmEyRsgcDoSC2cd6/G39h7/g3/AP8Agq/+wT4ti+JXwl/bA+COqeJYfD0Whadq3i34e3OpzaDpkMkjLZ6ezSIIY5vNLzEKjM3dsszftPRQB+f/APwzt/wcPqWji/bp/Z4BgA8idvhDcZmJ9QJv3ZAyOM5zU3/Cgf8Ag4jBG39uP9nLHf8A4tHec+//AB8V99UUAfAn/Cg/+Dij/o+T9nH/AMNLef8AyRTf+FDf8HEo6/t0/s6DHXHwku//AJIr79rK8Y6br+reHb7TfC2trp2oz2ckdhftEJBaSlSFl2Hh8Ejg0AfCkfwR/wCDhqVd0f7eX7NzA9CfhPd/0uKcPgZ/wcPscL+3b+zcSPT4T3n/AMkUR/sLf8FuPtE01v8A8FpNMMMk7tDHN8D7NjGpY4TIlXcAOM4yaVv2Fv8Agt7uJP8AwWh0jHt8DbT/AOPUAH/Cif8Ag4h/6Pr/AGbv/DTXn/yRSf8ACif+DiHv+3X+zf8A+GmvP/kigfsMf8Ftg6o3/BabRgWOFB+CFmCxwTgfv+Twac/7Cf8AwW7CMR/wWh0nIBx/xY+0P/tbmgDF8deD/wDgvF8MPDV34z+JP/BSL9lzw/pFhCZr7Vdb+HEtpbW8YIG95ZbtURckckgc1o6f8If+Dg3VrWC+0r9vv9m25guYEnt57f4VXLpLE4BR1ZbogqwIII4OeM15l+2d+w3/AMFkj+y/45l8a/8ABQqH4v6TNoDi/wDhVpnwJs5pvFSbQGtEWV2ELOSvQHbt3jmuv/4N+P8Agnp/wUI/YZ+Blzpn7aH7QE91peoWwk8K/CIyi9i8H5lZjvv9xMzMmxTGpKQlflJ3GgDpo/gT/wAHEUw3Q/t1/s6MM4yvwkuj/wC3NO/4UH/wcUf9Hy/s5n/e+El3/wDJFfetigSAFYmjDEkRsfu+3tU1AHwJ/wAKD/4OKP8Ao+T9nH/w0t5/8kUf8KD/AODij/o+T9nH/wANLef/ACRX33RQB8Cf8KD/AODij/o+T9nH/wANLef/ACRR/wAKA/4OJpOG/br/AGdlHcf8Kiuz/wC3FffdFABRRRQAUUUUAFFFFABRRRQAVS1+Qrp7xrMYtyndMFf92o5ZgV6EDofWrtNlbam7GeRQB8RfErxD8Wfij/wW2+HnwQ0j4r3ej+FPA3wR1bx1qXh2w0+3mil1iXUodMjE8rLvbfa3M7BVPysgPevtu2H7oHexBAxuTaR+GK4HxP8Ast/s/wDi740aP+0F4i+FGjXXjPQtMm0/SvEb27C7t7WWUSyQh1YZQyDdgg89MV6EAB0FABRRRQAUUUUAFFFFABRRRQB//9k=</file>
     </answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_i</text></tag>
-    <tag><text>class:class_11</text></tag>
-    <tag><text>chapter:mechanical_properties_of_fluids</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>section:mcq-i</text></tag>
+    <tag><text>class:class-11</text></tag>
+    <tag><text>chapter:mechanical-properties-of-fluids</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:medium</text></tag>
-    <tag><text>blooms:understand</text></tag>
     <tag><text>media:graph</text></tag>
     <tag><text>multiconcept:false</text></tag>
   </tags>
@@ -42,7 +41,7 @@
     </questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A streamline is a curve whose tangent at any point gives the direction of the fluid velocity at that point in steady flow.</p><p><strong>Step 2: Evaluation</strong><br/>In steady (streamline) flow, the velocity at any fixed point in space has a unique magnitude and direction. If two streamlines were to intersect, a fluid particle reaching the point of intersection would have two different velocity directions simultaneously, which is physically impossible in streamline flow.</p><p><strong>Step 3: Application</strong><br/>Inspecting the four flow patterns from left to right, the first three patterns consist of non-intersecting smooth curves (parallel upward-sloping curves, slightly diverging upward lines, and parallel downward-sloping curves). The fourth pattern on the far right shows streamlines crossing each other.</p><p><strong>Step 4: Final Conclusion</strong><br/>Therefore, the fourth diagram from the left (showing intersecting streamlines) does not represent a streamline flow.</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -52,15 +51,14 @@
   <answer fraction="0" format="html"><text><![CDATA[<p>Third diagram from the left (parallel curves pointing downward)</p>]]></text></answer>
   <answer fraction="100" format="html"><text><![CDATA[<p>Fourth diagram from the left (intersecting lines)</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_i</text></tag>
-    <tag><text>class:class_11</text></tag>
-    <tag><text>chapter:mechanical_properties_of_fluids</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>section:mcq-i</text></tag>
+    <tag><text>class:class-11</text></tag>
+    <tag><text>chapter:mechanical-properties-of-fluids</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:easy</text></tag>
-    <tag><text>blooms:understand</text></tag>
     <tag><text>media:diagram</text></tag>
     <tag><text>multiconcept:false</text></tag>
   </tags>
@@ -70,7 +68,7 @@
   <questiontext format="html"><text><![CDATA[<p>Along a streamline</p>]]></text></questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Streamline (or steady) flow is defined as flow in which the velocity of the fluid at every fixed point in space remains constant with time.</p><p><strong>Step 2: Evaluation</strong><br/>As a single fluid particle travels along a streamline, its speed and direction can change from one position to another (for example, when a pipe narrows, the fluid speeds up). Similarly, different particles at different positions at the same instant need not have the same velocity.</p><p><strong>Step 3: Application</strong><br/>However, every fluid particle that passes through a given fixed position along the streamline has the exact same velocity (both in magnitude and direction) at that position.</p><p><strong>Step 4: Final Conclusion</strong><br/>Thus, along a streamline, the velocity of all fluid particles crossing a given position is constant.</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -80,15 +78,14 @@
   <answer fraction="0" format="html"><text><![CDATA[<p>the velocity of all fluid particles at a given instant is constant.</p>]]></text></answer>
   <answer fraction="0" format="html"><text><![CDATA[<p>the speed of a fluid particle remains constant.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_i</text></tag>
-    <tag><text>class:class_11</text></tag>
-    <tag><text>chapter:mechanical_properties_of_fluids</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>section:mcq-i</text></tag>
+    <tag><text>class:class-11</text></tag>
+    <tag><text>chapter:mechanical-properties-of-fluids</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:easy</text></tag>
-    <tag><text>blooms:remember</text></tag>
     <tag><text>media:text</text></tag>
     <tag><text>multiconcept:false</text></tag>
   </tags>
@@ -98,7 +95,7 @@
   <questiontext format="html"><text><![CDATA[<p>An ideal fluid flows through a pipe of circular cross-section made of two sections with diameters \(2.5\text{ cm}\) and \(3.75\text{ cm}\). The ratio of the velocities in the two pipes is</p>]]></text></questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Diameter of the first circular section, \(d_1 = 2.5\text{ cm}\).<br/>Diameter of the second circular section, \(d_2 = 3.75\text{ cm}\).<br/>The fluid is ideal (incompressible and non-viscous) and flows steadily.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(v_1\) and \(v_2\) be the flow speeds in the sections of diameters \(d_1\) and \(d_2\), respectively, and \(A_1, A_2\) be their cross-sectional areas.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the equation of continuity for steady flow of an incompressible fluid:<br/>\[A_1 v_1 = A_2 v_2\]<br/>Since the cross-section is circular, \(A = \frac{\pi d^2}{4}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rearranging the continuity equation:<br/>\[\frac{v_1}{v_2} = \frac{A_2}{A_1} = \frac{\frac{\pi d_2^2}{4}}{\frac{\pi d_1^2}{4}} = \left(\frac{d_2}{d_1}\right)^2\]<br/>Substituting \(d_1 = 2.5\text{ cm}\) and \(d_2 = 3.75\text{ cm}\):<br/>\[\frac{v_1}{v_2} = \left(\frac{3.75\text{ cm}}{2.5\text{ cm}}\right)^2 = \left(\frac{3}{2}\right)^2 = \frac{9}{4}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The narrower pipe (\(2.5\text{ cm}\)) must have the higher speed, consistent with \(v_1 &gt; v_2\). The ratio of the velocities is \(9:4\).</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -108,15 +105,14 @@
   <answer fraction="0" format="html"><text><![CDATA[<p>\(\sqrt{3} : \sqrt{2}\)</p>]]></text></answer>
   <answer fraction="0" format="html"><text><![CDATA[<p>\(\sqrt{2} : \sqrt{3}\)</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_i</text></tag>
-    <tag><text>class:class_11</text></tag>
-    <tag><text>chapter:mechanical_properties_of_fluids</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>section:mcq-i</text></tag>
+    <tag><text>class:class-11</text></tag>
+    <tag><text>chapter:mechanical-properties-of-fluids</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:easy</text></tag>
-    <tag><text>blooms:apply</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:text</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -127,7 +123,7 @@
   <questiontext format="html"><text><![CDATA[<p>The angle of contact at the interface of water-glass is \(0^\circ\). Ethylalcohol-glass is \(0^\circ\). Mercury-glass is \(140^\circ\) and Methyliodide-glass is \(30^\circ\). A glass capillary is put in a trough containing one of these four liquids. It is observed that the meniscus is convex. The liquid in the trough is</p>]]></text></questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>The shape of a liquid meniscus in a narrow glass capillary depends on the angle of contact \(\theta\) between the liquid and glass. When \(\theta &lt; 90^\circ\) (acute), adhesive forces dominate over cohesive forces, the liquid wets the glass, and the meniscus is concave. When \(\theta &gt; 90^\circ\) (obtuse), cohesive forces dominate over adhesive forces, the liquid does not wet the glass, and the meniscus is convex.</p><p><strong>Step 2: Evaluation</strong><br/>Checking the given angles of contact with glass: water has \(0^\circ\), ethyl alcohol has \(0^\circ\), methyl iodide has \(30^\circ\) (all acute, \(\theta &lt; 90^\circ\)), whereas mercury has \(140^\circ\) (obtuse, \(\theta &gt; 90^\circ\)).</p><p><strong>Step 3: Final Conclusion</strong><br/>Since the meniscus is observed to be convex, the angle of contact must be obtuse. Therefore, the liquid in the trough is mercury.</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -137,15 +133,14 @@
   <answer fraction="100" format="html"><text><![CDATA[<p>mercury</p>]]></text></answer>
   <answer fraction="0" format="html"><text><![CDATA[<p>methyliodide</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_i</text></tag>
-    <tag><text>class:class_11</text></tag>
-    <tag><text>chapter:mechanical_properties_of_fluids</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>section:mcq-i</text></tag>
+    <tag><text>class:class-11</text></tag>
+    <tag><text>chapter:mechanical-properties-of-fluids</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:easy</text></tag>
-    <tag><text>blooms:understand</text></tag>
     <tag><text>media:text</text></tag>
     <tag><text>multiconcept:false</text></tag>
   </tags>
@@ -155,7 +150,7 @@
   <questiontext format="html"><text><![CDATA[<p>For a surface molecule</p>]]></text></questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Molecules inside the bulk of a liquid are surrounded symmetrically on all sides by neighbouring liquid molecules, so the resultant cohesive force on an interior molecule is zero. In contrast, a molecule at the free surface has liquid molecules only below it (within its sphere of molecular attraction) and very few vapour molecules above it.</p><p><strong>Step 2: Evaluation of Force</strong><br/>Because of this asymmetric molecular attraction, a surface molecule experiences a net inward (downward) cohesive force perpendicular to the liquid surface.</p><p><strong>Step 3: Evaluation of Potential Energy</strong><br/>To bring a molecule from the interior of the liquid to the surface, work must be done against this net downward force. This work is stored as extra potential energy in the surface molecule, making its potential energy greater than that of a molecule inside the bulk.</p><p><strong>Step 4: Final Conclusion</strong><br/>Therefore, for a surface molecule, there is a net downward force and its potential energy is more than that of a molecule inside.</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>false</single>
   <shuffleanswers>true</shuffleanswers>
@@ -165,15 +160,14 @@
   <answer fraction="-50" format="html"><text><![CDATA[<p>the potential energy is less than that of a molecule inside.</p>]]></text></answer>
   <answer fraction="50" format="html"><text><![CDATA[<p>the potential energy is more than that of a molecule inside.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_ii</text></tag>
-    <tag><text>class:class_11</text></tag>
-    <tag><text>chapter:mechanical_properties_of_fluids</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>section:mcq-ii</text></tag>
+    <tag><text>class:class-11</text></tag>
+    <tag><text>chapter:mechanical-properties-of-fluids</text></tag>
+    <tag><text>typology:multiple-correct</text></tag>
     <tag><text>difficulty:easy</text></tag>
-    <tag><text>blooms:understand</text></tag>
     <tag><text>media:text</text></tag>
     <tag><text>multiconcept:false</text></tag>
   </tags>
@@ -183,7 +177,7 @@
   <questiontext format="html"><text><![CDATA[<p>Pressure is a scalar quantity because</p>]]></text></questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Pressure at a point in a fluid is defined as the magnitude of the normal component of force acting per unit area:<br/>\[P = \lim_{\Delta A \to 0} \frac{\Delta F_{\perp}}{\Delta A}\]</p><p><strong>Step 2: Evaluation</strong><br/>Although force is a vector and an area element can be represented as a vector, pressure is not defined as a ratio of two vectors. Instead, only the scalar magnitude of the component of force normal to the surface (\(\Delta F_{\perp}\)) is divided by the scalar area \(\Delta A\). Consequently, pressure has no directional property and acts equally in all directions at a point in a static fluid.</p><p><strong>Step 3: Final Conclusion</strong><br/>Thus, pressure is a scalar quantity because it is the ratio of the magnitude of the force (specifically, the component of the force normal to the area) to the area.</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>false</single>
   <shuffleanswers>true</shuffleanswers>
@@ -193,15 +187,14 @@
   <answer fraction="50" format="html"><text><![CDATA[<p>it is the ratio of the component of the force normal to the area.</p>]]></text></answer>
   <answer fraction="-50" format="html"><text><![CDATA[<p>it does not depend on the size of the area chosen.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_ii</text></tag>
-    <tag><text>class:class_11</text></tag>
-    <tag><text>chapter:mechanical_properties_of_fluids</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>section:mcq-ii</text></tag>
+    <tag><text>class:class-11</text></tag>
+    <tag><text>chapter:mechanical-properties-of-fluids</text></tag>
+    <tag><text>typology:multiple-correct</text></tag>
     <tag><text>difficulty:medium</text></tag>
-    <tag><text>blooms:understand</text></tag>
     <tag><text>media:text</text></tag>
     <tag><text>multiconcept:false</text></tag>
   </tags>
@@ -213,7 +206,7 @@
     </questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A wooden block of cross-sectional area \(A_{\text{block}}\) and mass \(M\) floats in water with a coin of mass \(m\) and density \(\rho_c &gt; \rho_w\) on top. The submerged depth of the block is \(l\) and the water level in the container is \(h\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The coin is denser than water (\(\rho_c &gt; \rho_w\)), so it sinks to the bottom when it falls into the water. The container has a uniform cross-section.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Archimedes' principle, a floating body displaces a weight of water equal to its own weight, whereas a submerged body displaces a volume of water equal to its own volume.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Initially, the total volume of water displaced by the block-coin system is:<br/>\[V_1 = \frac{M + m}{\rho_w} = A_{\text{block}} \, l_1\]<br/>After the coin falls into the water and sinks, the block alone floats, displacing:<br/>\[V_{\text{block}} = \frac{M}{\rho_w} = A_{\text{block}} \, l_2\]<br/>Since \(M &lt; M + m\), we have \(l_2 &lt; l_1\), so \(l\) decreases.<br/>The sunken coin displaces only its own volume \(V_{\text{coin}} = \frac{m}{\rho_c}\). Thus, the total displaced volume of water is:<br/>\[V_2 = \frac{M}{\rho_w} + \frac{m}{\rho_c}\]<br/>Comparing \(V_2\) with \(V_1\): since \(\rho_c &gt; \rho_w\), \(\frac{m}{\rho_c} &lt; \frac{m}{\rho_w}\), so \(V_2 &lt; V_1\). Because the total displaced volume of water decreases, the water level \(h\) in the container also decreases.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both the submerged depth \(l\) of the wooden block and the water level \(h\) decrease.</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>false</single>
   <shuffleanswers>true</shuffleanswers>
@@ -223,15 +216,14 @@
   <answer fraction="-50" format="html"><text><![CDATA[<p>\(l\) increases.</p>]]></text></answer>
   <answer fraction="-50" format="html"><text><![CDATA[<p>\(h\) increases.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_ii</text></tag>
-    <tag><text>class:class_11</text></tag>
-    <tag><text>chapter:mechanical_properties_of_fluids</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>section:mcq-ii</text></tag>
+    <tag><text>class:class-11</text></tag>
+    <tag><text>chapter:mechanical-properties-of-fluids</text></tag>
+    <tag><text>typology:multiple-correct</text></tag>
     <tag><text>difficulty:medium</text></tag>
-    <tag><text>blooms:analyze</text></tag>
     <tag><text>media:diagram</text></tag>
     <tag><text>multiconcept:true</text></tag>
   </tags>
@@ -241,7 +233,7 @@
   <questiontext format="html"><text><![CDATA[<p>With increase in temperature, the viscosity of</p>]]></text></questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Viscosity arises from two different microscopic mechanisms in liquids and gases: intermolecular cohesive forces in liquids, and molecular momentum transfer between layers in gases.</p><p><strong>Step 2: Evaluation for Liquids</strong><br/>In liquids, molecules are closely packed and viscosity is dominated by cohesive forces between adjacent layers. When temperature increases, the kinetic energy of the molecules increases and they overcome these cohesive forces more easily, causing the viscosity of liquids to decrease.</p><p><strong>Step 3: Evaluation for Gases</strong><br/>In gases, molecules are far apart and cohesive forces are negligible; viscosity is due to the diffusion and collision of molecules carrying momentum across adjacent layers. When temperature increases, the random thermal speed of gas molecules increases (\(\eta \propto \sqrt{T}\)), increasing the rate of momentum transfer and hence increasing the viscosity of gases.</p><p><strong>Step 4: Final Conclusion</strong><br/>Therefore, with an increase in temperature, the viscosity of gases increases and the viscosity of liquids decreases.</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>false</single>
   <shuffleanswers>true</shuffleanswers>
@@ -251,15 +243,14 @@
   <answer fraction="50" format="html"><text><![CDATA[<p>gases increases.</p>]]></text></answer>
   <answer fraction="50" format="html"><text><![CDATA[<p>liquids decreases.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_ii</text></tag>
-    <tag><text>class:class_11</text></tag>
-    <tag><text>chapter:mechanical_properties_of_fluids</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>section:mcq-ii</text></tag>
+    <tag><text>class:class-11</text></tag>
+    <tag><text>chapter:mechanical-properties-of-fluids</text></tag>
+    <tag><text>typology:multiple-correct</text></tag>
     <tag><text>difficulty:easy</text></tag>
-    <tag><text>blooms:understand</text></tag>
     <tag><text>media:text</text></tag>
     <tag><text>multiconcept:false</text></tag>
   </tags>
@@ -269,7 +260,7 @@
   <questiontext format="html"><text><![CDATA[<p>Streamline flow is more likely for liquids with</p>]]></text></questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Whether fluid flow is streamline (laminar) or turbulent is determined by the dimensionless Reynolds number:<br/>\[R_e = \frac{\rho v d}{\eta}\]<br/>where \(\rho\) is the fluid density, \(v\) is the flow speed, \(d\) is the characteristic dimension (such as pipe diameter), and \(\eta\) is the coefficient of viscosity.</p><p><strong>Step 2: Evaluation</strong><br/>Streamline flow occurs when the Reynolds number is small (typically \(R_e &lt; 1000\)). From the formula, \(R_e\) is directly proportional to the density \(\rho\) and inversely proportional to the viscosity \(\eta\).</p><p><strong>Step 3: Final Conclusion</strong><br/>Hence, a smaller Reynolds number—and therefore streamline flow—is more likely for liquids with low density and high viscosity.</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>false</single>
   <shuffleanswers>true</shuffleanswers>
@@ -279,15 +270,14 @@
   <answer fraction="50" format="html"><text><![CDATA[<p>low density.</p>]]></text></answer>
   <answer fraction="-50" format="html"><text><![CDATA[<p>low viscosity.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_ii</text></tag>
-    <tag><text>class:class_11</text></tag>
-    <tag><text>chapter:mechanical_properties_of_fluids</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>section:mcq-ii</text></tag>
+    <tag><text>class:class-11</text></tag>
+    <tag><text>chapter:mechanical-properties-of-fluids</text></tag>
+    <tag><text>typology:multiple-correct</text></tag>
     <tag><text>difficulty:easy</text></tag>
-    <tag><text>blooms:understand</text></tag>
     <tag><text>media:text</text></tag>
     <tag><text>multiconcept:false</text></tag>
   </tags>

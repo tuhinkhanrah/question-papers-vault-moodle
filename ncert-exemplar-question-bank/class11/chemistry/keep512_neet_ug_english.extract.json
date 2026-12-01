@@ -79,5 +79,40 @@
       "attempt_count": 1
     }
   ],
-  "final_sha256": "798142d60dcefe9c4b0a05ead8b877a92529a35edfd62277a8d27e6ee5ae3d4f"
+  "final_sha256": "c74e2583f8fdad338d343de04f6b6704e33346967782eae127dccfe472f31099",
+  "content_migrations": [
+    {
+      "kind": "remove-blooms-tags",
+      "audit": "../../../blooms-tag-removal-20261130.json",
+      "before_sha256": "798142d60dcefe9c4b0a05ead8b877a92529a35edfd62277a8d27e6ee5ae3d4f",
+      "after_sha256": "7b1d23586d9284672cef35e326435a7970f14fe1d15eb3bcb74d7504c290657e",
+      "changed_batches": [
+        "pages_1_5.xml",
+        "pages_6_10.xml",
+        "pages_11_15.xml"
+      ]
+    },
+    {
+      "kind": "zero-exemplar-retry-penalty",
+      "audit": "../../exemplar-penalty-migration-20261130.json",
+      "before_sha256": "7b1d23586d9284672cef35e326435a7970f14fe1d15eb3bcb74d7504c290657e",
+      "after_sha256": "ff7f02dc2cbd6cf4a913332181bd9c00f0abec45e210722b684ad91d9c07e9ff",
+      "changed_batches": [
+        "pages_1_5.xml",
+        "pages_6_10.xml",
+        "pages_11_15.xml"
+      ]
+    },
+    {
+      "kind": "normalize-tags-and-legacy-typology",
+      "audit": "../../../tag-normalization-20261130.json",
+      "before_sha256": "ff7f02dc2cbd6cf4a913332181bd9c00f0abec45e210722b684ad91d9c07e9ff",
+      "after_sha256": "c74e2583f8fdad338d343de04f6b6704e33346967782eae127dccfe472f31099",
+      "changed_batches": [
+        "pages_1_5.xml",
+        "pages_6_10.xml",
+        "pages_11_15.xml"
+      ]
+    }
+  ]
 }

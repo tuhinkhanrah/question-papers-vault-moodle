@@ -4,7 +4,7 @@
   <questiontext format="html"><text><![CDATA[<p>7.1 For which of the following does the centre of mass lie outside the body?</p>]]></text></questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>The centre of mass of a body is the weighted average position of all its mass elements. For a solid, convex, uniform body, the centre of mass lies inside the material of the body. However, for a hollow or ring-shaped body with a central cavity, the centre of mass can lie in the empty space outside the physical material.</p><p><strong>Step 2: Evaluation of Each Body</strong><br/>A pencil, a shotput (solid sphere), and a dice (solid cube) are all solid bodies whose mass is distributed continuously throughout their volume, so their centres of mass lie inside their respective materials. A bangle is a circular ring whose mass is concentrated along its circumference. By symmetry, its centre of mass lies at its geometric centre, which is in the empty space surrounded by the ring.</p><p><strong>Step 3: Final Conclusion</strong><br/>Therefore, the centre of mass lies outside the body for a bangle.</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -14,14 +14,13 @@
   <answer fraction="0" format="html"><text><![CDATA[<p>A dice</p>]]></text></answer>
   <answer fraction="100" format="html"><text><![CDATA[<p>A bangle</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_i</text></tag>
-    <tag><text>chapter:system_of_particles_and_rotational_motion</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>section:mcq-i</text></tag>
+    <tag><text>chapter:system-of-particles-and-rotational-motion</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:easy</text></tag>
-    <tag><text>blooms:understand</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:text</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -34,7 +33,7 @@
     </questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>The centre of mass of a composite system shifts toward the region containing greater mass. In a hollow sphere whose upper half is filled with air and lower half is filled with sand, the density of sand is much greater than the density of air.</p><p><strong>Step 2: Evaluation of the Mass Distribution</strong><br/>Because the lower hemisphere contains sand (far greater mass than the air in the upper hemisphere), the centre of mass of the system must lie below the geometric centre of the sphere along the vertical axis of symmetry. For a uniform solid hemisphere of radius \(R\), the centre of mass lies at a distance \(\frac{3R}{8}\) below the flat face (the geometric centre). Including the uniform hollow spherical shell shifts the centre of mass slightly upward toward the geometric centre, placing it just below the horizontal diameter in the sand-filled region.</p><p><strong>Step 3: Final Conclusion</strong><br/>Point C lies along the vertical symmetry axis just below the geometric centre inside the sand-filled lower half, so C is the likely position of the centre of mass.</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -44,14 +43,13 @@
   <answer fraction="100" format="html"><text><![CDATA[<p>C</p>]]></text></answer>
   <answer fraction="0" format="html"><text><![CDATA[<p>D</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_i</text></tag>
-    <tag><text>chapter:system_of_particles_and_rotational_motion</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>section:mcq-i</text></tag>
+    <tag><text>chapter:system-of-particles-and-rotational-motion</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:easy</text></tag>
-    <tag><text>blooms:understand</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:diagram</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -64,7 +62,7 @@
     </questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A particle of mass \(m\) moves in the \(yz\)-plane parallel to the \(+y\)-axis at \(z = a\) with uniform speed \(v\). It bounces elastically from a wall located at \(y = \text{constant}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(\hat{\mathbf{e}}_x, \hat{\mathbf{e}}_y, \hat{\mathbf{e}}_z\) form a right-handed orthonormal basis. Before hitting the wall, the velocity is \(\mathbf{v}_i = v\hat{\mathbf{e}}_y\). Since the collision with the wall at \(y = \text{constant}\) is elastic and normal to the wall, the \(y\)-component of velocity reverses while \(z = a\) remains unchanged, giving \(\mathbf{v}_f = -v\hat{\mathbf{e}}_y\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The angular momentum of a particle about the origin is \(\mathbf{L} = \mathbf{r} \times \mathbf{p} = m(\mathbf{r} \times \mathbf{v})\). The position vector at the wall is \(\mathbf{r} = y\hat{\mathbf{e}}_y + a\hat{\mathbf{e}}_z\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Initial angular momentum about the origin:<br/>\[\mathbf{L}_i = m(y\hat{\mathbf{e}}_y + a\hat{\mathbf{e}}_z) \times (v\hat{\mathbf{e}}_y) = mva(\hat{\mathbf{e}}_z \times \hat{\mathbf{e}}_y) = -mva\hat{\mathbf{e}}_x\]<br/>Final angular momentum about the origin:<br/>\[\mathbf{L}_f = m(y\hat{\mathbf{e}}_y + a\hat{\mathbf{e}}_z) \times (-v\hat{\mathbf{e}}_y) = -mva(\hat{\mathbf{e}}_z \times \hat{\mathbf{e}}_y) = +mva\hat{\mathbf{e}}_x\]<br/>Change in angular momentum:<br/>\[\Delta \mathbf{L} = \mathbf{L}_f - \mathbf{L}_i = mva\hat{\mathbf{e}}_x - (-mva\hat{\mathbf{e}}_x) = 2mva\hat{\mathbf{e}}_x\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The units of \(mva\) are \(\text{kg}\cdot\text{m}^2/\text{s}\), matching angular momentum, and the vector is independent of \(y\) as required. Therefore, the change in angular momentum is \(2mva\hat{\mathbf{e}}_x\).</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -74,14 +72,13 @@
   <answer fraction="0" format="html"><text><![CDATA[<p>\(ymv\hat{\mathbf{e}}_x\)</p>]]></text></answer>
   <answer fraction="0" format="html"><text><![CDATA[<p>\(2ymv\hat{\mathbf{e}}_x\)</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_i</text></tag>
-    <tag><text>chapter:system_of_particles_and_rotational_motion</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>section:mcq-i</text></tag>
+    <tag><text>chapter:system-of-particles-and-rotational-motion</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:medium</text></tag>
-    <tag><text>blooms:apply</text></tag>
     <tag><text>calculation:moderate</text></tag>
     <tag><text>media:diagram</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -92,7 +89,7 @@
   <questiontext format="html"><text><![CDATA[<p>7.4 When a disc rotates with uniform angular velocity, which of the following is not true?</p>]]></text></questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Uniform angular velocity means that the angular velocity vector \(\boldsymbol{\omega}\) is constant in both magnitude (angular speed) and direction (orientation of the axis and sense of rotation) over time, and is non-zero if the disc is rotating.</p><p><strong>Step 2: Evaluation</strong><br/>Since \(\boldsymbol{\omega}\) is constant, the sense of rotation remains the same, the orientation of the axis of rotation remains the same, and the speed of rotation is non-zero and remains constant. However, angular acceleration is defined as \(\boldsymbol{\alpha} = \frac{d\boldsymbol{\omega}}{dt}\). Because \(\boldsymbol{\omega}\) does not change with time, \(\boldsymbol{\alpha} = \mathbf{0}\).</p><p><strong>Step 3: Final Conclusion</strong><br/>Thus, the statement that the angular acceleration is non-zero and remains same is not true.</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -102,14 +99,13 @@
   <answer fraction="0" format="html"><text><![CDATA[<p>The speed of rotation is non-zero and remains same.</p>]]></text></answer>
   <answer fraction="100" format="html"><text><![CDATA[<p>The angular acceleration is non-zero and remains same.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_i</text></tag>
-    <tag><text>chapter:system_of_particles_and_rotational_motion</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>section:mcq-i</text></tag>
+    <tag><text>chapter:system-of-particles-and-rotational-motion</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:easy</text></tag>
-    <tag><text>blooms:understand</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:text</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -122,7 +118,7 @@
     </questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>The moment of inertia of a system about an axis is given by \(I_z = \sum m_i r_i^2\), where \(r_i\) is the perpendicular distance of mass element \(m_i\) from the \(z\)-axis.</p><p><strong>Step 2: Evaluation</strong><br/>Originally, the piece \(Q\) of mass \(m_Q\) was located at some non-zero distance \(r &gt; 0\) from the \(z\)-axis (which passes through the centre of the plate). Removing \(Q\) reduces the moment of inertia by \(\Delta I_{\text{removed}} = m_Q r^2\). Gluing the same piece at the centre of the plate places its mass closer to (effectively on) the \(z\)-axis, contributing a much smaller moment of inertia \(I_{\text{centre}} \ll m_Q r^2\).</p><p><strong>Step 3: Final Conclusion</strong><br/>Since mass is moved closer to the axis of rotation, the net moment of inertia about the \(z\)-axis is decreased.</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -132,14 +128,13 @@
   <answer fraction="0" format="html"><text><![CDATA[<p>the same</p>]]></text></answer>
   <answer fraction="0" format="html"><text><![CDATA[<p>changed in unpredicted manner.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_i</text></tag>
-    <tag><text>chapter:system_of_particles_and_rotational_motion</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>section:mcq-i</text></tag>
+    <tag><text>chapter:system-of-particles-and-rotational-motion</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:easy</text></tag>
-    <tag><text>blooms:understand</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:diagram</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -152,7 +147,7 @@
     </questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>For a uniform square plate centred at the origin \((0,0)\), the initial centre of mass is at \((0,0)\). If a piece of mass \(m_Q\) located at \((x_Q, y_Q)\) is removed and placed at the origin \((0,0)\), the new centre of mass coordinates are \(\mathbf{r}_{\text{cm}} = \frac{M_{\text{total}}(0,0) - m_Q(x_Q, y_Q) + m_Q(0,0)}{M_{\text{total}}} = -\frac{m_Q}{M_{\text{total}}}(x_Q, y_Q)\).</p><p><strong>Step 2: Evaluation</strong><br/>From the diagram, the removed piece \(Q\) lies in the first quadrant, where \(x_Q &gt; 0\) and \(y_Q &gt; 0\). Therefore, the new centre of mass has coordinates \(x_{\text{cm}} &lt; 0\) and \(y_{\text{cm}} &lt; 0\).</p><p><strong>Step 3: Final Conclusion</strong><br/>Both coordinates being negative places the new centre of mass in quadrant III.</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -162,14 +157,13 @@
   <answer fraction="100" format="html"><text><![CDATA[<p>III</p>]]></text></answer>
   <answer fraction="0" format="html"><text><![CDATA[<p>IV</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_i</text></tag>
-    <tag><text>chapter:system_of_particles_and_rotational_motion</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>section:mcq-i</text></tag>
+    <tag><text>chapter:system-of-particles-and-rotational-motion</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:easy</text></tag>
-    <tag><text>blooms:apply</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:diagram</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -180,7 +174,7 @@
   <questiontext format="html"><text><![CDATA[<p>7.7 The density of a non-uniform rod of length \(1\text{ m}\) is given by \(\rho(x) = a(1+bx^2)\) where \(a\) and \(b\) are constants and \(0 \le x \le 1\). The centre of mass of the rod will be at</p>]]></text></questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A rod of length \(L = 1\text{ m}\) extends from \(x = 0\) to \(x = 1\) with linear mass density \(\rho(x) = a(1 + bx^2)\), where \(a\) and \(b\) are constants.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The rod lies along the \(x\)-axis from \(x = 0\) to \(x = 1\). An infinitesimal element of length \(dx\) at position \(x\) has mass \(dm = \rho(x)\,dx\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The \(x\)-coordinate of the centre of mass of a continuous one-dimensional body is:<br/>\[x_{\text{cm}} = \frac{\int_0^L x \rho(x)\,dx}{\int_0^L \rho(x)\,dx}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluate the numerator:<br/>\[\int_0^1 x \cdot a(1 + bx^2)\,dx = a \int_0^1 (x + bx^3)\,dx = a \left[ \frac{x^2}{2} + \frac{bx^4}{4} \right]_0^1 = a\left(\frac{1}{2} + \frac{b}{4}\right) = \frac{a(2 + b)}{4}\]<br/>Evaluate the denominator:<br/>\[\int_0^1 a(1 + bx^2)\,dx = a \left[ x + \frac{bx^3}{3} \right]_0^1 = a\left(1 + \frac{b}{3}\right) = \frac{a(3 + b)}{3}\]<br/>Divide the numerator by the denominator:<br/>\[x_{\text{cm}} = \frac{\frac{a(2 + b)}{4}}{\frac{a(3 + b)}{3}} = \frac{3(2 + b)}{4(3 + b)}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For a uniform rod (\(b = 0\)), the expression gives \(x_{\text{cm}} = \frac{3 \times 2}{4 \times 3} = \frac{1}{2}\text{ m}\), which is correct. Thus, the centre of mass is at \(\frac{3(2+b)}{4(3+b)}\).</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -190,14 +184,13 @@
   <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{3(3+b)}{4(2+b)}\)</p>]]></text></answer>
   <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{4(3+b)}{3(2+b)}\)</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_i</text></tag>
-    <tag><text>chapter:system_of_particles_and_rotational_motion</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>section:mcq-i</text></tag>
+    <tag><text>chapter:system-of-particles-and-rotational-motion</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:medium</text></tag>
-    <tag><text>blooms:apply</text></tag>
     <tag><text>calculation:moderate</text></tag>
     <tag><text>media:equation</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -208,7 +201,7 @@
   <questiontext format="html"><text><![CDATA[<p>7.8 A Merry-go-round, made of a ring-like platform of radius \(R\) and mass \(M\), is revolving with angular speed \(\omega\). A person of mass \(M\) is standing on it. At one instant, the person jumps off the round, radially away from the centre of the round (as seen from the round). The speed of the round afterwards is</p>]]></text></questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A ring-like platform of mass \(M\) and radius \(R\) rotates with angular speed \(\omega\), carrying a person of mass \(M\) on its rim. The person jumps off radially away from the centre as seen from the round.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>No external torque acts on the platform-plus-person system about the vertical rotation axis. Furthermore, as seen from the round, the person jumps radially, meaning the impulse exerted by the person on the round is purely radial.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Angular momentum of the system is conserved: \(L_i = L_f\). Also, a radial force has zero moment arm about the centre, so \(\boldsymbol{\tau} = \mathbf{r} \times \mathbf{F} = \mathbf{0}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Because the person jumps radially as seen from the rotating platform, the person retains the tangential velocity \(v_t = \omega R\) of the platform rim at the instant of leaving. Therefore, the angular momentum carried away by the person is \(L_{\text{person}} = M v_t R = M R^2 \omega\).<br/>Initially, the total angular momentum is:<br/>\[L_i = (I_{\text{ring}} + I_{\text{person}})\omega = (MR^2 + MR^2)\omega = 2MR^2\omega\]<br/>After the jump, by conservation of angular momentum:<br/>\[L_{\text{ring}}' + L_{\text{person}} = 2MR^2\omega \implies MR^2\omega' + MR^2\omega = 2MR^2\omega \implies \omega' = \omega\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Equivalently, since the person exerts only a radial force on the round, zero torque acts on the round itself, so its angular speed remains \(\omega\).</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>true</single>
   <shuffleanswers>true</shuffleanswers>
@@ -218,14 +211,13 @@
   <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{\omega}{2}\)</p>]]></text></answer>
   <answer fraction="0" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_i</text></tag>
-    <tag><text>chapter:system_of_particles_and_rotational_motion</text></tag>
-    <tag><text>typology:mcq</text></tag>
+    <tag><text>section:mcq-i</text></tag>
+    <tag><text>chapter:system-of-particles-and-rotational-motion</text></tag>
+    <tag><text>typology:standard-mcq</text></tag>
     <tag><text>difficulty:medium</text></tag>
-    <tag><text>blooms:apply</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:text</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -236,7 +228,7 @@
   <questiontext format="html"><text><![CDATA[<p>7.9 Choose the correct alternatives:</p>]]></text></questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>In rotational motion, angular momentum \(\mathbf{L}\) and angular velocity \(\boldsymbol{\omega}\) are related through the inertia tensor. In translational motion, linear momentum is \(\mathbf{p} = m\mathbf{v}\).</p><p><strong>Step 2: Evaluation of Each Statement</strong><br/>1. For a general rotational motion (for example, rotation about an axis that is not a principal axis of symmetry), \(\mathbf{L}\) and \(\boldsymbol{\omega}\) need not be parallel.<br/>2. Even for rotation about a fixed axis, if the body is not symmetric about that axis (not a principal axis), \(\mathbf{L}\) has components perpendicular to \(\boldsymbol{\omega}\), so they are not always parallel.<br/>3. For general translational motion, \(\mathbf{p} = m\mathbf{v}\), where mass \(m\) is a positive scalar; therefore, \(\mathbf{p}\) and \(\mathbf{v}\) are always parallel.<br/>4. In general translational motion (such as projectile motion or circular motion), the acceleration \(\mathbf{a}\) can be at any angle to the velocity \(\mathbf{v}\), so they need not be parallel.</p><p><strong>Step 3: Final Conclusion</strong><br/>The correct statements are that for a general rotational motion, \(\mathbf{L}\) and \(\boldsymbol{\omega}\) need not be parallel, and for a general translational motion, \(\mathbf{p}\) and \(\mathbf{v}\) are always parallel.</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>false</single>
   <shuffleanswers>true</shuffleanswers>
@@ -246,14 +238,13 @@
   <answer fraction="50" format="html"><text><![CDATA[<p>For a general translational motion, momentum \(\mathbf{p}\) and velocity \(\mathbf{v}\) are always parallel.</p>]]></text></answer>
   <answer fraction="-50" format="html"><text><![CDATA[<p>For a general translational motion, acceleration \(\mathbf{a}\) and velocity \(\mathbf{v}\) are always parallel.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_ii</text></tag>
-    <tag><text>chapter:system_of_particles_and_rotational_motion</text></tag>
-    <tag><text>typology:multi_correct_mcq</text></tag>
+    <tag><text>section:mcq-ii</text></tag>
+    <tag><text>chapter:system-of-particles-and-rotational-motion</text></tag>
+    <tag><text>typology:multiple-correct</text></tag>
     <tag><text>difficulty:medium</text></tag>
-    <tag><text>blooms:understand</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:text</text></tag>
     <tag><text>multiconcept:true</text></tag>
@@ -266,7 +257,7 @@
     </questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two particles 1 and 2, each of mass \(m\), move with speed \(v\) in opposite directions along parallel lines at perpendicular distances \(d_1\) and \(d_2\) (\(d_2 &gt; d_1\)) from point A in the same plane.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(\odot\) denote a unit vector directed out of the page and \(\otimes\) denote a unit vector directed into the page. Particle 1 moves to the right along the upper line, and particle 2 moves to the left along the lower line.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The angular momentum of a particle about point A is \(\mathbf{l} = \mathbf{r} \times m\mathbf{v}\), whose magnitude is \(mvd\), where \(d\) is the perpendicular distance from A to the line of motion.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For particle 1: \(\mathbf{r}_1\) points down and right from A, while \(\mathbf{v}_1\) points to the right. By the right-hand rule, \(\mathbf{r}_1 \times \mathbf{v}_1\) points out of the page (\(\odot\)), with magnitude \(mvd_1\). Thus \(\mathbf{l}_1 = mvd_1\odot\).<br/>For particle 2: \(\mathbf{r}_2\) points down and right from A, while \(\mathbf{v}_2\) points to the left. By the right-hand rule, \(\mathbf{r}_2 \times \mathbf{v}_2\) points into the page (\(\otimes\)), with magnitude \(mvd_2\). Thus \(\mathbf{l}_2 = mvd_2\otimes\).<br/>Since \(d_2 &gt; d_1\) and \(\mathbf{l}_1\) and \(\mathbf{l}_2\) are oppositely directed, the total angular momentum about A is:<br/>\[\mathbf{l} = \mathbf{l}_1 + \mathbf{l}_2 = mv(d_2 - d_1)\otimes\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The magnitudes use perpendicular distances \(d_1\) and \(d_2\) rather than \(r_1\) and \(r_2\). Hence, \(\mathbf{l}_1 = mvd_1\odot\) and \(\mathbf{l} = mv(d_2 - d_1)\otimes\) are correct.</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>false</single>
   <shuffleanswers>false</shuffleanswers>
@@ -276,14 +267,13 @@
   <answer fraction="-50" format="html"><text><![CDATA[<p>Total angular momentum of the system about A is \(\mathbf{l} = mv(r_1 + r_2) \odot\)</p>]]></text></answer>
   <answer fraction="50" format="html"><text><![CDATA[<p>Total angular momentum of the system about A is \(\mathbf{l} = mv(d_2 - d_1) \otimes\)<br/>\(\odot\) represents a unit vector coming out of the page. \(\otimes\) represents a unit vector going into the page.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_ii</text></tag>
-    <tag><text>chapter:system_of_particles_and_rotational_motion</text></tag>
-    <tag><text>typology:multi_correct_mcq</text></tag>
+    <tag><text>section:mcq-ii</text></tag>
+    <tag><text>chapter:system-of-particles-and-rotational-motion</text></tag>
+    <tag><text>typology:multiple-correct</text></tag>
     <tag><text>difficulty:medium</text></tag>
-    <tag><text>blooms:apply</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:diagram</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -294,7 +284,7 @@
   <questiontext format="html"><text><![CDATA[<p>7.11 The net external torque on a system of particles about an axis is zero. Which of the following are compatible with it?</p>]]></text></questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>The torque of a force \(\mathbf{F}\) about an axis is the component along that axis of \(\boldsymbol{\tau} = \mathbf{r} \times \mathbf{F}\), where \(\mathbf{r}\) is the position vector from a point on the axis to the point of application of the force.</p><p><strong>Step 2: Evaluation of Each Condition</strong><br/>1. If forces act radially from a point on the axis, \(\mathbf{r}\) and \(\mathbf{F}\) are parallel (or antiparallel), so \(\mathbf{r} \times \mathbf{F} = \mathbf{0}\).<br/>2. If forces act directly on the axis of rotation, the perpendicular distance from the axis is zero (\(\mathbf{r} = \mathbf{0}\)), giving zero torque.<br/>3. If forces act parallel to the axis of rotation, \(\mathbf{r} \times \mathbf{F}\) is perpendicular to the axis, so its component along the axis of rotation is zero.<br/>4. If individual forces produce non-zero torques that are equal in magnitude and opposite in direction, their vector sum is zero.</p><p><strong>Step 3: Final Conclusion</strong><br/>All four situations are compatible with the net external torque about the axis being zero.</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>false</single>
   <shuffleanswers>true</shuffleanswers>
@@ -304,14 +294,13 @@
   <answer fraction="25" format="html"><text><![CDATA[<p>The forces may be acting parallel to the axis of rotation.</p>]]></text></answer>
   <answer fraction="25" format="html"><text><![CDATA[<p>The torque caused by some forces may be equal and opposite to that caused by other forces.</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_ii</text></tag>
-    <tag><text>chapter:system_of_particles_and_rotational_motion</text></tag>
-    <tag><text>typology:multi_correct_mcq</text></tag>
+    <tag><text>section:mcq-ii</text></tag>
+    <tag><text>chapter:system-of-particles-and-rotational-motion</text></tag>
+    <tag><text>typology:multiple-correct</text></tag>
     <tag><text>difficulty:medium</text></tag>
-    <tag><text>blooms:understand</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:text</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -324,7 +313,7 @@
     </questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A force \(\mathbf{F}\) acts in the \(x\)-\(y\) plane at point P on a lamina. Two parallel axes \(z\) and \(z'\) are perpendicular to the lamina (pointing along \(+\hat{\mathbf{k}}\)), with P closer to the \(z'\)-axis than to the \(z\)-axis.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Torque about an axis is given by \(\boldsymbol{\tau} = \mathbf{r} \times \mathbf{F}\), where \(\mathbf{r}\) is drawn from the axis to point P, and the direction is determined by the right-hand rule.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Magnitude of torque is \(\tau = r_\perp F\), where \(r_\perp\) is the perpendicular distance from the axis to the line of action of \(\mathbf{F}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. From the \(z\)-axis (on the left) to P, \(\mathbf{r}\) points toward the right, and \(\mathbf{F}\) tends to rotate the lamina counter-clockwise about the \(z\)-axis when viewed from above, so \(\boldsymbol{\tau}\) is along \(+\hat{\mathbf{k}}\), not \(-\hat{\mathbf{k}}\).<br/>2. From the \(z'\)-axis (on the right) to P, \(\mathbf{r}'\) points toward the left, and \(\mathbf{F}\) tends to rotate the lamina clockwise about the \(z'\)-axis when viewed from above, so \(\boldsymbol{\tau}'\) is along \(-\hat{\mathbf{k}}\).<br/>3. Because P is farther from the \(z\)-axis than from the \(z'\)-axis, the perpendicular lever arm from the \(z\)-axis is larger, so the magnitude of \(\boldsymbol{\tau}\) about the \(z\)-axis is greater than that about the \(z'\)-axis.<br/>4. Torques calculated about two different axes cannot be added together to give a "total torque".</p><p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, the torque \(\boldsymbol{\tau}'\) about the \(z'\)-axis is along \(-\hat{\mathbf{k}}\), and the torque \(\boldsymbol{\tau}\) about the \(z\)-axis is greater in magnitude than that about the \(z'\)-axis.</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>false</single>
   <shuffleanswers>true</shuffleanswers>
@@ -334,14 +323,13 @@
   <answer fraction="50" format="html"><text><![CDATA[<p>Torque \(\boldsymbol{\tau}\) caused by \(\mathbf{F}\) about \(z\) axis is greater in magnitude than that about \(z'\) axis.</p>]]></text></answer>
   <answer fraction="-50" format="html"><text><![CDATA[<p>Total torque is given by \(\boldsymbol{\tau} = \boldsymbol{\tau} + \boldsymbol{\tau}'\).</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_ii</text></tag>
-    <tag><text>chapter:system_of_particles_and_rotational_motion</text></tag>
-    <tag><text>typology:multi_correct_mcq</text></tag>
+    <tag><text>section:mcq-ii</text></tag>
+    <tag><text>chapter:system-of-particles-and-rotational-motion</text></tag>
+    <tag><text>typology:multiple-correct</text></tag>
     <tag><text>difficulty:medium</text></tag>
-    <tag><text>blooms:analyze</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:diagram</text></tag>
     <tag><text>multiconcept:false</text></tag>
@@ -354,7 +342,7 @@
     </questiontext>
   <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A uniform solid cube of edge length \(a\) and mass \(m\) has its centre at O. The \(x\), \(y\), and \(z\) axes pass through O parallel to the edges of the cube. The axis \(z'\) passes along edge AD parallel to the \(z\)-axis, and the axis \(z''\) passes along the face diagonal BG.</p><p><strong>Step 2: Relevant Formulae and Principles</strong><br/>1. The perpendicular axis theorem (\(I_z = I_x + I_y\)) applies only to planar (2D) laminae, not to 3D solids like a cube.<br/>2. By the parallel axis theorem, \(I = I_{\text{cm}} + md^2\) for two parallel axes separated by distance \(d\).</p><p><strong>Step 3: Step-by-Step Evaluation</strong><br/>1. Because the cube is a 3D body, \(I_x = I_y = I_z = \frac{1}{6}ma^2\) by symmetry, so \(I_z \neq I_x + I_y\). Hence \(I_z = I_x + I_y\) is false.<br/>2. The axis \(z'\) (along edge AD) is parallel to the \(z\)-axis through O, and the perpendicular distance between them is \(d = \sqrt{\left(\frac{a}{2}\right)^2 + \left(\frac{a}{2}\right)^2} = \frac{a}{\sqrt{2}}\). By the parallel axis theorem, \(I'_z = I_z + m\left(\frac{a}{\sqrt{2}}\right)^2 = I_z + \frac{ma^2}{2}\). Hence this relation is true.<br/>3. The axis \(z''\) (along BG) is not parallel to the \(z\)-axis, so the parallel axis theorem cannot be applied between \(z\) and \(z''\). Hence \(I''_z = I_z + \frac{ma^2}{2}\) is false.<br/>4. By symmetry of the cube about its centre O, the moments of inertia about the \(x\)-axis and \(y\)-axis are equal: \(I_x = I_y\). Hence this is true.</p><p><strong>Step 4: Final Conclusion</strong><br/>The true statements are \(I'_z = I_z + \frac{ma^2}{2}\) and \(I_x = I_y\).</p>]]></text></generalfeedback>
   <defaultgrade>4.0000000</defaultgrade>
-  <penalty>0.2500000</penalty>
+  <penalty>0.0000000</penalty>
   <hidden>0</hidden>
   <single>false</single>
   <shuffleanswers>true</shuffleanswers>
@@ -364,14 +352,13 @@
   <answer fraction="-50" format="html"><text><![CDATA[<p>The moment of inertia of cube about \(z''\) is \(I''_z = I_z + \frac{ma^2}{2}\)</p>]]></text></answer>
   <answer fraction="50" format="html"><text><![CDATA[<p>\(I_x = I_y\)</p>]]></text></answer>
   <tags>
-    <tag><text>standard:neet_ug</text></tag>
+    <tag><text>standard:neet-ug</text></tag>
     <tag><text>lang:en</text></tag>
     <tag><text>subject:physics</text></tag>
-    <tag><text>section:mcq_ii</text></tag>
-    <tag><text>chapter:system_of_particles_and_rotational_motion</text></tag>
-    <tag><text>typology:multi_correct_mcq</text></tag>
+    <tag><text>section:mcq-ii</text></tag>
+    <tag><text>chapter:system-of-particles-and-rotational-motion</text></tag>
+    <tag><text>typology:multiple-correct</text></tag>
     <tag><text>difficulty:medium</text></tag>
-    <tag><text>blooms:apply</text></tag>
     <tag><text>calculation:light</text></tag>
     <tag><text>media:diagram</text></tag>
     <tag><text>multiconcept:true</text></tag>

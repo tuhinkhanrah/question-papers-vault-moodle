@@ -55,5 +55,34 @@
       "attempt_count": 1
     }
   ],
-  "final_sha256": "a1233da3ee9cb2ad71971673da665a9c8921cb4909450334afa1060ba6cdb0ae"
+  "final_sha256": "9d797dee2c0e3d56014b4cf2d935d152966f427dbff06ddd2f47921c2348bb5a",
+  "content_migrations": [
+    {
+      "kind": "remove-blooms-tags",
+      "audit": "../../../blooms-tag-removal-20261130.json",
+      "before_sha256": "a1233da3ee9cb2ad71971673da665a9c8921cb4909450334afa1060ba6cdb0ae",
+      "after_sha256": "f0b14fa3b374b1ce3d6eeb636d4a2c00efc22293811ca9d58e497ccc96b2c2ae",
+      "changed_batches": [
+        "pages_1_5.xml"
+      ]
+    },
+    {
+      "kind": "zero-exemplar-retry-penalty",
+      "audit": "../../exemplar-penalty-migration-20261130.json",
+      "before_sha256": "f0b14fa3b374b1ce3d6eeb636d4a2c00efc22293811ca9d58e497ccc96b2c2ae",
+      "after_sha256": "fc21d08f41481f069d4c8e5ac598bc8a4338bd2162462f25bbca4ae106b60062",
+      "changed_batches": [
+        "pages_1_5.xml"
+      ]
+    },
+    {
+      "kind": "normalize-tags-and-legacy-typology",
+      "audit": "../../../tag-normalization-20261130.json",
+      "before_sha256": "fc21d08f41481f069d4c8e5ac598bc8a4338bd2162462f25bbca4ae106b60062",
+      "after_sha256": "9d797dee2c0e3d56014b4cf2d935d152966f427dbff06ddd2f47921c2348bb5a",
+      "changed_batches": [
+        "pages_1_5.xml"
+      ]
+    }
+  ]
 }

@@ -177,5 +177,55 @@
       "attempt_count": 1
     }
   ],
-  "final_sha256": "9c93851aa7d9c3a462c70fba8726757a78fa89df385820148a10ab4b97669d69"
+  "final_sha256": "dcc08fa1fbcbc977d2ace6bfe1d322624488e48573f3fc800e81fb32b1103bc3",
+  "grading_migrations": [
+    {
+      "kind": "neet-previous-paper-retry-and-wrong-fraction",
+      "audit": "../neet-grading-migration-20261130.json",
+      "before_sha256": "9c93851aa7d9c3a462c70fba8726757a78fa89df385820148a10ab4b97669d69",
+      "after_sha256": "7376f76129938b30b0c0efffa059f6eaca4d6335d63da93b9c42e055f25e24df"
+    }
+  ],
+  "content_migrations": [
+    {
+      "kind": "remove-blooms-tags",
+      "audit": "../../../blooms-tag-removal-20261130.json",
+      "before_sha256": "7376f76129938b30b0c0efffa059f6eaca4d6335d63da93b9c42e055f25e24df",
+      "after_sha256": "661ff458721bdf3f06006d8ada32f0ab18529c5aa1066db12929c33ccfa243a1",
+      "changed_batches": [
+        "pages_1_1.xml",
+        "pages_2_2.xml",
+        "pages_3_3.xml",
+        "pages_4_4.xml",
+        "pages_5_5.xml",
+        "pages_6_6.xml",
+        "pages_7_7.xml",
+        "pages_8_8.xml",
+        "pages_9_9.xml",
+        "pages_10_10.xml",
+        "pages_11_11.xml",
+        "pages_12_12.xml"
+      ]
+    },
+    {
+      "kind": "normalize-tags-and-legacy-typology",
+      "audit": "../../../tag-normalization-20261130.json",
+      "before_sha256": "661ff458721bdf3f06006d8ada32f0ab18529c5aa1066db12929c33ccfa243a1",
+      "after_sha256": "dcc08fa1fbcbc977d2ace6bfe1d322624488e48573f3fc800e81fb32b1103bc3",
+      "changed_batches": [
+        "pages_1_1.xml",
+        "pages_2_2.xml",
+        "pages_3_3.xml",
+        "pages_4_4.xml",
+        "pages_5_5.xml",
+        "pages_6_6.xml",
+        "pages_7_7.xml",
+        "pages_8_8.xml",
+        "pages_9_9.xml",
+        "pages_10_10.xml",
+        "pages_11_11.xml",
+        "pages_12_12.xml"
+      ]
+    }
+  ]
 }
